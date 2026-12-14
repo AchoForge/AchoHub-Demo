@@ -1,0 +1,28 @@
+{
+  "name": "achohub-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AchoHub demo edition: the real AchoHub interface on a simulated, browser-only backend with synthetic data.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test \"test/*.test.mjs\" sandbox/test.mjs",
+    "test:e2e": "node test/e2e.mjs",
+    "check:privacy": "node tools/privacy-check.mjs",
+    "export:frontend": "node tools/export-frontend.mjs"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@babel/core": "^8.1.7",
+    "@babel/plugin-syntax-jsx": "^8.1.5",
+    "@vitejs/plugin-react": "^6.3.1",
+    "esbuild": "^0.28.2",
+    "playwright": "1.63.0",
+    "vite": "^8.4.3"
+  }
+}

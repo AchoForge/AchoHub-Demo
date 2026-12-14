@@ -1,0 +1,2731 @@
+{
+ "captured_on": "2026-12-14",
+ "discovery": {
+  "profile": {
+   "specialties": [
+    {
+     "id": "qa_testing",
+     "label": "QA / testing",
+     "weight": 1,
+     "keywords": [
+      "qa",
+      "quality assurance",
+      "tester",
+      "testing",
+      "test engineer",
+      "test automation",
+      "sdet",
+      "manual testing",
+      "crowdtesting",
+      "usability testing",
+      "test cases",
+      "quality engineer",
+      "softwaretest"
+     ]
+    },
+    {
+     "id": "automation",
+     "label": "Automatización",
+     "weight": 0.9,
+     "keywords": [
+      "automation",
+      "automatisierung",
+      "rpa",
+      "scripting",
+      "workflow automation",
+      "playwright",
+      "selenium",
+      "cypress",
+      "zapier",
+      "n8n",
+      "make.com"
+     ]
+    },
+    {
+     "id": "tools",
+     "label": "Desarrollo de herramientas",
+     "weight": 0.8,
+     "keywords": [
+      "internal tools",
+      "tooling",
+      "developer tools",
+      "command line tools",
+      "chrome extension",
+      "api integration"
+     ]
+    },
+    {
+     "id": "programming",
+     "label": "Programación",
+     "weight": 0.8,
+     "keywords": [
+      "developer",
+      "software engineer",
+      "programmer",
+      "javascript",
+      "typescript",
+      "node.js",
+      "nodejs",
+      "react",
+      "python",
+      "full stack",
+      "fullstack",
+      "backend",
+      "frontend",
+      "web developer",
+      "coding"
+     ]
+    },
+    {
+     "id": "accessibility",
+     "label": "Accesibilidad",
+     "weight": 0.8,
+     "keywords": [
+      "accessibility",
+      "wcag",
+      "a11y",
+      "barrierefreiheit",
+      "screen reader"
+     ]
+    },
+    {
+     "id": "performance",
+     "label": "Rendimiento",
+     "weight": 0.7,
+     "keywords": [
+      "performance testing",
+      "load testing",
+      "k6",
+      "jmeter",
+      "gatling"
+     ]
+    }
+   ],
+   "languages": [
+    {
+     "code": "sv",
+     "level": "native"
+    },
+    {
+     "code": "en",
+     "level": "C2"
+    },
+    {
+     "code": "de",
+     "level": "C1"
+    }
+   ],
+   "residence": {
+    "country": "DE",
+    "work_authorization": [
+     "DE",
+     "EU"
+    ]
+   },
+   "experience": {
+    "years": null,
+    "professional_years": 7,
+    "professional_skills": [
+     "playwright",
+     "cypress",
+     "postman",
+     "typescript",
+     "jira",
+     "github actions"
+    ],
+    "personal_projects_years": 3,
+    "personal_project_skills": [
+     "k6",
+     "python"
+    ],
+    "community_contributions": [
+     "playwright"
+    ],
+    "management_years": null,
+    "missing_skills": [],
+    "enrolled_student": null,
+    "skills": [
+     "qa",
+     "test automation",
+     "playwright",
+     "cypress",
+     "api testing",
+     "typescript",
+     "javascript",
+     "python",
+     "accessibility",
+     "k6",
+     "ci/cd",
+     "sql"
+    ],
+    "domains": []
+   },
+   "min_hourly_rate": 65,
+   "currency": "EUR",
+   "preferred_employment": [
+    "freelance",
+    "contract"
+   ],
+   "work_modes": [
+    "remote",
+    "hybrid"
+   ],
+   "availability": "From next month, 30–35 h/week",
+   "flexibility_keywords": [
+    "flexible hours",
+    "flexible schedule",
+    "flexible working hours",
+    "work your own hours",
+    "set your own hours",
+    "own schedule",
+    "asynchronous",
+    "self-paced",
+    "at your own pace",
+    "flexible working",
+    "flexible arbeitszeiten",
+    "freie zeiteinteilung",
+    "part-time flexible"
+   ],
+   "dealbreakers": [
+    "us citizen",
+    "security clearance",
+    "must reside in the us",
+    "relocation required",
+    "on-site only"
+   ],
+   "negative_keywords": [
+    "gambling"
+   ],
+   "skill_catalog": []
+  },
+  "sources": [
+   {
+    "id": 1,
+    "connector": "remotive",
+    "name": "Remotive",
+    "config": {},
+    "enabled": 1,
+    "last_run_at": null,
+    "next_run_at": null,
+    "last_success_at": null,
+    "last_error": null,
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "connector_label": "Remotive",
+    "kind": "api",
+    "terms_url": "https://github.com/remotive-io/remote-jobs-api",
+    "attribution": "Ofertas de Remotive (remotive.com). Enlaza siempre a la oferta original.",
+    "min_interval_minutes": 360,
+    "api_key_env": null,
+    "api_key_configured": null,
+    "access_mode": null,
+    "test_mode_env": null,
+    "jobs": 0,
+    "new_jobs": 0
+   },
+   {
+    "id": 2,
+    "connector": "himalayas",
+    "name": "Himalayas",
+    "config": {
+     "queries": [
+      "qa",
+      "tester",
+      "quality assurance",
+      "test automation",
+      "accessibility"
+     ]
+    },
+    "enabled": 1,
+    "last_run_at": null,
+    "next_run_at": null,
+    "last_success_at": null,
+    "last_error": null,
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "connector_label": "Himalayas",
+    "kind": "api",
+    "terms_url": "https://himalayas.app/docs/remote-jobs-api",
+    "attribution": "Ofertas de Himalayas (himalayas.app). Enlaza siempre a la oferta original.",
+    "min_interval_minutes": 720,
+    "api_key_env": null,
+    "api_key_configured": null,
+    "access_mode": null,
+    "test_mode_env": null,
+    "jobs": 0,
+    "new_jobs": 0
+   },
+   {
+    "id": 3,
+    "connector": "jobicy",
+    "name": "Jobicy (Europa)",
+    "config": {
+     "geo": "europe"
+    },
+    "enabled": 0,
+    "last_run_at": null,
+    "next_run_at": null,
+    "last_success_at": null,
+    "last_error": null,
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "connector_label": "Jobicy",
+    "kind": "api",
+    "terms_url": "https://jobicy.com/jobs-rss-feed",
+    "attribution": "Ofertas de Jobicy (jobicy.com). Enlaza siempre a la oferta original.",
+    "min_interval_minutes": 240,
+    "api_key_env": null,
+    "api_key_configured": null,
+    "access_mode": null,
+    "test_mode_env": null,
+    "jobs": 0,
+    "new_jobs": 0
+   },
+   {
+    "id": 4,
+    "connector": "arbeitnow",
+    "name": "Arbeitnow",
+    "config": {
+     "pages": 2
+    },
+    "enabled": 1,
+    "last_run_at": null,
+    "next_run_at": null,
+    "last_success_at": null,
+    "last_error": null,
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "connector_label": "Arbeitnow",
+    "kind": "api",
+    "terms_url": "https://www.arbeitnow.com/blog/job-board-api",
+    "attribution": "Ofertas de Arbeitnow (arbeitnow.com). Enlaza siempre a la oferta original.",
+    "min_interval_minutes": 180,
+    "api_key_env": null,
+    "api_key_configured": null,
+    "access_mode": null,
+    "test_mode_env": null,
+    "jobs": 0,
+    "new_jobs": 0
+   }
+  ],
+  "connectors": [
+   {
+    "id": "remotive",
+    "label": "Remotive",
+    "kind": "api",
+    "website": "https://remotive.com",
+    "termsUrl": "https://github.com/remotive-io/remote-jobs-api",
+    "attribution": "Ofertas de Remotive (remotive.com). Enlaza siempre a la oferta original.",
+    "minIntervalMinutes": 360,
+    "completeListing": false,
+    "apiKeyEnv": null,
+    "apiKeyConfigured": null,
+    "testModeEnv": null,
+    "accessMode": null
+   },
+   {
+    "id": "himalayas",
+    "label": "Himalayas",
+    "kind": "api",
+    "website": "https://himalayas.app",
+    "termsUrl": "https://himalayas.app/docs/remote-jobs-api",
+    "attribution": "Ofertas de Himalayas (himalayas.app). Enlaza siempre a la oferta original.",
+    "minIntervalMinutes": 720,
+    "completeListing": false,
+    "apiKeyEnv": null,
+    "apiKeyConfigured": null,
+    "testModeEnv": null,
+    "accessMode": null
+   },
+   {
+    "id": "jobicy",
+    "label": "Jobicy",
+    "kind": "api",
+    "website": "https://jobicy.com",
+    "termsUrl": "https://jobicy.com/jobs-rss-feed",
+    "attribution": "Ofertas de Jobicy (jobicy.com). Enlaza siempre a la oferta original.",
+    "minIntervalMinutes": 240,
+    "completeListing": false,
+    "apiKeyEnv": null,
+    "apiKeyConfigured": null,
+    "testModeEnv": null,
+    "accessMode": null
+   },
+   {
+    "id": "arbeitnow",
+    "label": "Arbeitnow",
+    "kind": "api",
+    "website": "https://www.arbeitnow.com",
+    "termsUrl": "https://www.arbeitnow.com/blog/job-board-api",
+    "attribution": "Ofertas de Arbeitnow (arbeitnow.com). Enlaza siempre a la oferta original.",
+    "minIntervalMinutes": 180,
+    "completeListing": false,
+    "apiKeyEnv": null,
+    "apiKeyConfigured": null,
+    "testModeEnv": null,
+    "accessMode": null
+   },
+   {
+    "id": "themuse",
+    "label": "The Muse",
+    "kind": "api",
+    "website": "https://www.themuse.com",
+    "termsUrl": "https://www.themuse.com/developers/api/v2/terms",
+    "attribution": "Ofertas de The Muse (themuse.com). Enlaza siempre a la oferta original.",
+    "minIntervalMinutes": 360,
+    "completeListing": false,
+    "apiKeyEnv": null,
+    "apiKeyConfigured": null,
+    "testModeEnv": null,
+    "accessMode": "missing_key"
+   },
+   {
+    "id": "lever",
+    "label": "Lever (bolsa de empresa)",
+    "kind": "ats",
+    "website": "https://jobs.lever.co",
+    "termsUrl": "https://github.com/lever/postings-api",
+    "attribution": "Bolsa pública de la empresa en Lever. Enlaza siempre a la oferta original.",
+    "minIntervalMinutes": 360,
+    "completeListing": true,
+    "apiKeyEnv": null,
+    "apiKeyConfigured": null,
+    "testModeEnv": null,
+    "accessMode": null
+   },
+   {
+    "id": "greenhouse",
+    "label": "Greenhouse (bolsa de empresa)",
+    "kind": "ats",
+    "website": "https://job-boards.greenhouse.io",
+    "termsUrl": "https://docs.greenhouse.io/job-board.html",
+    "attribution": "Bolsa pública de la empresa en Greenhouse. Enlaza siempre a la oferta original.",
+    "minIntervalMinutes": 360,
+    "completeListing": true,
+    "apiKeyEnv": null,
+    "apiKeyConfigured": null,
+    "testModeEnv": null,
+    "accessMode": null
+   }
+  ],
+  "companies": [
+   {
+    "id": 1,
+    "name": "Brightwave Fintech",
+    "website": "https://brightwave.example.com/careers",
+    "access": "manual",
+    "source_id": null,
+    "review_every_days": 7,
+    "last_reviewed_at": null,
+    "active": 1,
+    "notes": "Fictional fintech; careers page checked by hand.",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "source_name": null,
+    "source_last_success_at": null,
+    "new_jobs": 0,
+    "next_review_date": null,
+    "review_due": true
+   },
+   {
+    "id": 2,
+    "name": "Northwind Cloud",
+    "website": "https://northwind.example.com/jobs",
+    "access": "manual",
+    "source_id": null,
+    "review_every_days": 14,
+    "last_reviewed_at": null,
+    "active": 1,
+    "notes": "Fictional cloud provider with a QA guild.",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "source_name": null,
+    "source_last_success_at": null,
+    "new_jobs": 0,
+    "next_review_date": null,
+    "review_due": true
+   },
+   {
+    "id": 3,
+    "name": "Testwerk Crowd",
+    "website": "https://testwerk.example.com/community",
+    "access": "manual",
+    "source_id": null,
+    "review_every_days": 30,
+    "last_reviewed_at": null,
+    "active": 1,
+    "notes": "Fictional crowdtesting platform (talent community).",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "source_name": null,
+    "source_last_success_at": null,
+    "new_jobs": 0,
+    "next_review_date": null,
+    "review_due": true
+   },
+   {
+    "id": 4,
+    "name": "Kestrel Public Services",
+    "website": "https://kestrel.example.com/vacancies",
+    "access": "manual",
+    "source_id": null,
+    "review_every_days": 14,
+    "last_reviewed_at": null,
+    "active": 0,
+    "notes": "Paused: tenders only twice a year.",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "source_name": null,
+    "source_last_success_at": null,
+    "new_jobs": 0,
+    "next_review_date": null,
+    "review_due": false
+   }
+  ],
+  "searches": [
+   {
+    "id": 1,
+    "name": "Accessibility",
+    "params": {
+     "status": "active",
+     "specialty": "accessibility"
+    },
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17"
+   },
+   {
+    "id": 2,
+    "name": "Freelance QA, remote",
+    "params": {
+     "status": "active",
+     "employment": "freelance",
+     "remote": "remote",
+     "sort": "score"
+    },
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17"
+   }
+  ],
+  "jobs": [
+   {
+    "id": 1,
+    "fingerprint": "brightwave fintech|senior qa automation engineer playwright",
+    "title": "Senior QA Automation Engineer (Playwright)",
+    "company": "Brightwave Fintech",
+    "description": "Freelance contract, 6 months, 32 h/week. Build and maintain an end-to-end test suite with Playwright and TypeScript for a payments web app. API testing with REST and contract tests, CI pipelines on GitHub Actions. English required, German is a plus. Remote within the EU.",
+    "url": "https://brightwave.example.com/jobs/senior-qa-automation",
+    "apply_url": null,
+    "location_text": "Remote, EU",
+    "location_scope": "europe",
+    "countries": [],
+    "remote_type": "remote",
+    "employment_type": "freelance",
+    "salary_min": 75,
+    "salary_max": 90,
+    "salary_currency": "EUR",
+    "salary_period": "hour",
+    "required_languages": [
+     "en"
+    ],
+    "posting_language": "en",
+    "tags": [],
+    "published_at": "2026-12-05T00:00:00.000Z",
+    "expires_at": null,
+    "score": 85,
+    "score_breakdown": [
+     {
+      "key": "specialty",
+      "label": "QA / testing (título: qa)",
+      "points": 55
+     },
+     {
+      "key": "remote",
+      "label": "Trabajo remoto",
+      "points": 15
+     },
+     {
+      "key": "employment",
+      "label": "Contrato preferido (freelance)",
+      "points": 10
+     },
+     {
+      "key": "experience",
+      "label": "Nivel Senior; tu experiencia profesional (7 años) lo cubre",
+      "points": 0
+     },
+     {
+      "key": "salary",
+      "label": "Remuneración ≈ 90 EUR/h, cumple tu mínimo",
+      "points": 5
+     }
+    ],
+    "unknowns": [],
+    "specialties": [
+     "qa_testing",
+     "automation",
+     "programming"
+    ],
+    "status": "new",
+    "availability": "open",
+    "opportunity_id": null,
+    "manual": 0,
+    "notes": null,
+    "first_seen_at": "2026-12-14T19:23:17.496Z",
+    "last_checked_at": "2026-12-14T19:23:17.496Z",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "eligibility": "compatible",
+    "eligibility_reasons": [
+     {
+      "kind": "residence",
+      "value": "EU",
+      "strength": "required",
+      "status": "met",
+      "field": "description",
+      "evidence": "Remote within the EU.",
+      "evidence_partial": false,
+      "label": "Residencia admitida: UE / Europa"
+     },
+     {
+      "kind": "language",
+      "value": "en",
+      "strength": "preferred",
+      "field": "description",
+      "evidence": "English required, German is a plus.",
+      "evidence_partial": false,
+      "status": "met",
+      "label": "inglés: tu nivel C2 es suficiente"
+     }
+    ],
+    "eligibility_override": null,
+    "eligibility_override_note": null,
+    "eligibility_override_at": null,
+    "salary_source": "structured",
+    "salary_confidence": "reliable",
+    "salary_text": null,
+    "analysis_version": 5,
+    "eligibility_basis": "requirements_checked",
+    "seniority": "senior",
+    "employment_effective": "freelance",
+    "employment_evidence": null,
+    "pay_kind": "hourly",
+    "pay_conditional": 0,
+    "pay_evidence": null,
+    "posting_kind": "vacancy",
+    "posting_evidence": null,
+    "sources": [
+     {
+      "source_id": 1,
+      "label": "Remotive",
+      "url": "https://brightwave.example.com/jobs/senior-qa-automation",
+      "first_seen_at": "2026-12-14T19:23:17.496Z",
+      "last_checked_at": "2026-12-14T19:23:17.496Z"
+     }
+    ],
+    "duplicates": []
+   },
+   {
+    "id": 2,
+    "fingerprint": "helio energy systems|test automation consultant",
+    "title": "Test Automation Consultant",
+    "company": "Helio Energy Systems",
+    "description": "Contract for 9 months. Introduce test automation for a grid-monitoring dashboard: Cypress, API tests, test strategy and coaching for two developers. Hybrid in Leipzig, two office days a month. German C1 and English.",
+    "url": "https://helio.example.com/careers/test-automation-consultant",
+    "apply_url": null,
+    "location_text": "Leipzig, Germany (hybrid)",
+    "location_scope": "germany",
+    "countries": [],
+    "remote_type": "hybrid",
+    "employment_type": "contract",
+    "salary_min": 600,
+    "salary_max": 680,
+    "salary_currency": "EUR",
+    "salary_period": "day",
+    "required_languages": [],
+    "posting_language": "en",
+    "tags": [],
+    "published_at": "2026-11-28T00:00:00.000Z",
+    "expires_at": null,
+    "score": 60,
+    "score_breakdown": [
+     {
+      "key": "specialty",
+      "label": "QA / testing (título: test automation)",
+      "points": 55
+     },
+     {
+      "key": "remote",
+      "label": "Híbrido: requiere desplazamientos",
+      "points": -10
+     },
+     {
+      "key": "employment",
+      "label": "Contrato preferido (por contrato/proyecto)",
+      "points": 10
+     },
+     {
+      "key": "salary",
+      "label": "Remuneración ≈ 85 EUR/h, cumple tu mínimo",
+      "points": 5
+     }
+    ],
+    "unknowns": [],
+    "specialties": [
+     "qa_testing",
+     "automation"
+    ],
+    "status": "saved",
+    "availability": "open",
+    "opportunity_id": null,
+    "manual": 1,
+    "notes": "Strong match; asked Helio about the start date.",
+    "first_seen_at": "2026-12-14T19:23:17.589Z",
+    "last_checked_at": "2026-12-14T19:23:17.589Z",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "eligibility": "compatible",
+    "eligibility_reasons": [
+     {
+      "kind": "residence",
+      "value": "germany",
+      "field": "location",
+      "evidence": "Leipzig, Germany (hybrid)",
+      "evidence_partial": false,
+      "strength": "unclear",
+      "status": "met",
+      "label": "La fuente indica Alemania, que incluye tu residencia (Alemania)"
+     },
+     {
+      "kind": "language",
+      "value": "de",
+      "strength": "required",
+      "field": "description",
+      "evidence": "German C1 and English.",
+      "evidence_partial": false,
+      "status": "met",
+      "label": "alemán: exige C1, tienes C1"
+     }
+    ],
+    "eligibility_override": null,
+    "eligibility_override_note": null,
+    "eligibility_override_at": null,
+    "salary_source": "manual",
+    "salary_confidence": "reliable",
+    "salary_text": null,
+    "analysis_version": 5,
+    "eligibility_basis": "requirements_checked",
+    "seniority": null,
+    "employment_effective": "contract",
+    "employment_evidence": null,
+    "pay_kind": "daily",
+    "pay_conditional": 0,
+    "pay_evidence": null,
+    "posting_kind": "vacancy",
+    "posting_evidence": null,
+    "sources": [
+     {
+      "source_id": null,
+      "label": "Captura manual",
+      "url": "https://helio.example.com/careers/test-automation-consultant",
+      "first_seen_at": "2026-12-14T19:23:17.589Z",
+      "last_checked_at": "2026-12-14T19:23:17.589Z"
+     }
+    ],
+    "duplicates": []
+   },
+   {
+    "id": 3,
+    "fingerprint": "civitas digital|qa engineer mobile apps",
+    "title": "QA Engineer, Mobile Apps",
+    "company": "Civitas Digital",
+    "description": "Permanent full-time role. Manual and automated testing of iOS and Android citizen-service apps, Appium, accessibility checks (WCAG 2.2). Fluent German required.",
+    "url": "https://civitas.example.com/jobs/qa-mobile",
+    "apply_url": null,
+    "location_text": "Remote, Germany",
+    "location_scope": "germany",
+    "countries": [],
+    "remote_type": "remote",
+    "employment_type": "full_time",
+    "salary_min": 62000,
+    "salary_max": 72000,
+    "salary_currency": "EUR",
+    "salary_period": "year",
+    "required_languages": [
+     "de"
+    ],
+    "posting_language": null,
+    "tags": [],
+    "published_at": "2026-12-10T00:00:00.000Z",
+    "expires_at": null,
+    "score": 55,
+    "score_breakdown": [
+     {
+      "key": "specialty",
+      "label": "QA / testing (título: qa)",
+      "points": 55
+     },
+     {
+      "key": "remote",
+      "label": "Trabajo remoto",
+      "points": 15
+     },
+     {
+      "key": "salary",
+      "label": "Remuneración ≈ 41.86 EUR/h, por debajo de tu mínimo",
+      "points": -15
+     }
+    ],
+    "unknowns": [],
+    "specialties": [
+     "qa_testing",
+     "accessibility"
+    ],
+    "status": "new",
+    "availability": "open",
+    "opportunity_id": null,
+    "manual": 0,
+    "notes": null,
+    "first_seen_at": "2026-12-14T19:23:17.598Z",
+    "last_checked_at": "2026-12-14T19:23:17.598Z",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "eligibility": "compatible",
+    "eligibility_reasons": [
+     {
+      "kind": "residence",
+      "value": "germany",
+      "field": "location",
+      "evidence": "Remote, Germany",
+      "evidence_partial": false,
+      "strength": "unclear",
+      "status": "met",
+      "label": "La fuente indica Alemania, que incluye tu residencia (Alemania)"
+     },
+     {
+      "kind": "language",
+      "value": "de",
+      "strength": "required",
+      "field": "description",
+      "evidence": "Fluent German required.",
+      "evidence_partial": false,
+      "status": "met",
+      "label": "alemán: exige C1, tienes C1"
+     }
+    ],
+    "eligibility_override": null,
+    "eligibility_override_note": null,
+    "eligibility_override_at": null,
+    "salary_source": "structured",
+    "salary_confidence": "reliable",
+    "salary_text": null,
+    "analysis_version": 5,
+    "eligibility_basis": "requirements_checked",
+    "seniority": null,
+    "employment_effective": "full_time",
+    "employment_evidence": null,
+    "pay_kind": "yearly",
+    "pay_conditional": 0,
+    "pay_evidence": null,
+    "posting_kind": "vacancy",
+    "posting_evidence": null,
+    "sources": [
+     {
+      "source_id": 4,
+      "label": "Arbeitnow",
+      "url": "https://civitas.example.com/jobs/qa-mobile",
+      "first_seen_at": "2026-12-14T19:23:17.598Z",
+      "last_checked_at": "2026-12-14T19:23:17.598Z"
+     }
+    ],
+    "duplicates": []
+   },
+   {
+    "id": 4,
+    "fingerprint": "orbit commerce|sdet typescript api testing",
+    "title": "SDET (TypeScript, API testing)",
+    "company": "Orbit Commerce",
+    "description": "Contract role. Own API and end-to-end tests for a headless commerce platform. TypeScript, Playwright, Postman, k6 for load tests. Flexible hours, asynchronous team across time zones.",
+    "url": "https://orbit.example.com/careers/sdet-typescript",
+    "apply_url": null,
+    "location_text": "Worldwide",
+    "location_scope": "worldwide",
+    "countries": [],
+    "remote_type": "remote",
+    "employment_type": "contract",
+    "salary_min": 55,
+    "salary_max": 70,
+    "salary_currency": "USD",
+    "salary_period": "hour",
+    "required_languages": [],
+    "posting_language": null,
+    "tags": [],
+    "published_at": "2026-12-12T00:00:00.000Z",
+    "expires_at": null,
+    "score": 95,
+    "score_breakdown": [
+     {
+      "key": "specialty",
+      "label": "QA / testing (título: testing, sdet)",
+      "points": 55
+     },
+     {
+      "key": "remote",
+      "label": "Trabajo remoto",
+      "points": 15
+     },
+     {
+      "key": "employment",
+      "label": "Contrato preferido (por contrato/proyecto)",
+      "points": 10
+     },
+     {
+      "key": "flexibility",
+      "label": "Flexibilidad horaria (flexible hours, asynchronous)",
+      "points": 10
+     },
+     {
+      "key": "fresh",
+      "label": "Publicada hace 3 días o menos",
+      "points": 5
+     }
+    ],
+    "unknowns": [
+     "remuneración comparable (otra moneda o periodo)"
+    ],
+    "specialties": [
+     "qa_testing",
+     "automation",
+     "programming",
+     "performance"
+    ],
+    "status": "seen",
+    "availability": "open",
+    "opportunity_id": null,
+    "manual": 0,
+    "notes": null,
+    "first_seen_at": "2026-12-14T19:23:17.605Z",
+    "last_checked_at": "2026-12-14T19:23:17.605Z",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "eligibility": "compatible",
+    "eligibility_reasons": [
+     {
+      "kind": "residence",
+      "value": "WORLD",
+      "field": "location",
+      "evidence": "Worldwide",
+      "evidence_partial": false,
+      "strength": "required",
+      "status": "met",
+      "label": "La fuente la marca como remota desde cualquier país"
+     }
+    ],
+    "eligibility_override": null,
+    "eligibility_override_note": null,
+    "eligibility_override_at": null,
+    "salary_source": "structured",
+    "salary_confidence": "reliable",
+    "salary_text": null,
+    "analysis_version": 5,
+    "eligibility_basis": "no_requirements_found",
+    "seniority": null,
+    "employment_effective": "contract",
+    "employment_evidence": null,
+    "pay_kind": "hourly",
+    "pay_conditional": 0,
+    "pay_evidence": null,
+    "posting_kind": "vacancy",
+    "posting_evidence": null,
+    "sources": [
+     {
+      "source_id": 2,
+      "label": "Himalayas",
+      "url": "https://orbit.example.com/careers/sdet-typescript",
+      "first_seen_at": "2026-12-14T19:23:17.605Z",
+      "last_checked_at": "2026-12-14T19:23:17.605Z"
+     }
+    ],
+    "duplicates": []
+   },
+   {
+    "id": 5,
+    "fingerprint": "meridian insurance|quality engineer",
+    "title": "Quality Engineer (m/w/d)",
+    "company": "Meridian Insurance",
+    "description": "Vollzeit, unbefristet, vor Ort in Hamburg. Testmanagement für Versicherungsportale, Selenium, SQL. Verhandlungssicheres Deutsch (C2) erforderlich. On-site only.",
+    "url": "https://meridian.example.com/jobs/quality-engineer-hamburg",
+    "apply_url": null,
+    "location_text": "Hamburg, Germany",
+    "location_scope": "germany",
+    "countries": [],
+    "remote_type": "onsite",
+    "employment_type": "full_time",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": "unknown",
+    "required_languages": [
+     "de"
+    ],
+    "posting_language": null,
+    "tags": [],
+    "published_at": "2026-11-23T00:00:00.000Z",
+    "expires_at": null,
+    "score": 0,
+    "score_breakdown": [
+     {
+      "key": "specialty",
+      "label": "QA / testing (título: quality engineer)",
+      "points": 55
+     },
+     {
+      "key": "remote",
+      "label": "Presencial",
+      "points": -35
+     },
+     {
+      "key": "languages",
+      "label": "Exige alemán C2; tu nivel es C1",
+      "points": -25
+     }
+    ],
+    "unknowns": [
+     "remuneración"
+    ],
+    "specialties": [
+     "qa_testing",
+     "automation"
+    ],
+    "status": "discarded",
+    "availability": "open",
+    "opportunity_id": null,
+    "manual": 0,
+    "notes": "On-site only in Hamburg.",
+    "first_seen_at": "2026-12-14T19:23:17.612Z",
+    "last_checked_at": "2026-12-14T19:23:17.612Z",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "eligibility": "incompatible",
+    "eligibility_reasons": [
+     {
+      "kind": "residence",
+      "value": "germany",
+      "field": "location",
+      "evidence": "Hamburg, Germany",
+      "evidence_partial": false,
+      "strength": "unclear",
+      "status": "met",
+      "label": "La fuente indica Alemania, que incluye tu residencia (Alemania)"
+     },
+     {
+      "kind": "dealbreaker",
+      "value": "on-site only",
+      "strength": "unclear",
+      "status": "unmet",
+      "field": "description",
+      "evidence": "On-site only.",
+      "evidence_partial": false,
+      "label": "Contiene «on-site only», que marcaste en tu perfil como requisito que no cumples"
+     },
+     {
+      "kind": "language",
+      "value": "de",
+      "strength": "required",
+      "field": "description",
+      "evidence": "Verhandlungssicheres Deutsch (C2) erforderlich.",
+      "evidence_partial": false,
+      "status": "unmet",
+      "label": "Exige alemán C2; tu nivel es C1"
+     }
+    ],
+    "eligibility_override": null,
+    "eligibility_override_note": null,
+    "eligibility_override_at": null,
+    "salary_source": "structured",
+    "salary_confidence": null,
+    "salary_text": null,
+    "analysis_version": 5,
+    "eligibility_basis": null,
+    "seniority": null,
+    "employment_effective": "full_time",
+    "employment_evidence": null,
+    "pay_kind": "unknown",
+    "pay_conditional": 0,
+    "pay_evidence": null,
+    "posting_kind": "vacancy",
+    "posting_evidence": null,
+    "sources": [
+     {
+      "source_id": 4,
+      "label": "Arbeitnow",
+      "url": "https://meridian.example.com/jobs/quality-engineer-hamburg",
+      "first_seen_at": "2026-12-14T19:23:17.612Z",
+      "last_checked_at": "2026-12-14T19:23:17.612Z"
+     }
+    ],
+    "duplicates": []
+   },
+   {
+    "id": 6,
+    "fingerprint": "quanta games|game qa tester part time",
+    "title": "Game QA Tester (part-time)",
+    "company": "Quanta Games",
+    "description": "Part-time, 20 h/week. Exploratory and regression testing of a cooperative puzzle game on PC and consoles, bug reports in Jira. Flexible schedule.",
+    "url": "https://quanta.example.com/jobs/game-qa-part-time",
+    "apply_url": null,
+    "location_text": "Remote, EU",
+    "location_scope": "europe",
+    "countries": [],
+    "remote_type": "remote",
+    "employment_type": "part_time",
+    "salary_min": 24,
+    "salary_max": 28,
+    "salary_currency": "EUR",
+    "salary_period": "hour",
+    "required_languages": [],
+    "posting_language": null,
+    "tags": [],
+    "published_at": "2026-12-08T00:00:00.000Z",
+    "expires_at": null,
+    "score": 65,
+    "score_breakdown": [
+     {
+      "key": "specialty",
+      "label": "QA / testing (título: qa, tester)",
+      "points": 55
+     },
+     {
+      "key": "remote",
+      "label": "Trabajo remoto",
+      "points": 15
+     },
+     {
+      "key": "flexibility",
+      "label": "Flexibilidad horaria (flexible schedule)",
+      "points": 10
+     },
+     {
+      "key": "salary",
+      "label": "Remuneración ≈ 28 EUR/h, por debajo de tu mínimo",
+      "points": -15
+     }
+    ],
+    "unknowns": [],
+    "specialties": [
+     "qa_testing"
+    ],
+    "status": "seen",
+    "availability": "open",
+    "opportunity_id": null,
+    "manual": 0,
+    "notes": null,
+    "first_seen_at": "2026-12-14T19:23:17.618Z",
+    "last_checked_at": "2026-12-14T19:23:17.618Z",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "eligibility": "compatible",
+    "eligibility_reasons": [
+     {
+      "kind": "residence",
+      "value": "europe",
+      "field": "location",
+      "evidence": "Remote, EU",
+      "evidence_partial": false,
+      "strength": "unclear",
+      "status": "met",
+      "label": "La fuente indica UE / Europa, que incluye tu residencia (Alemania)"
+     }
+    ],
+    "eligibility_override": null,
+    "eligibility_override_note": null,
+    "eligibility_override_at": null,
+    "salary_source": "structured",
+    "salary_confidence": "reliable",
+    "salary_text": null,
+    "analysis_version": 5,
+    "eligibility_basis": "no_requirements_found",
+    "seniority": null,
+    "employment_effective": "part_time",
+    "employment_evidence": null,
+    "pay_kind": "hourly",
+    "pay_conditional": 0,
+    "pay_evidence": null,
+    "posting_kind": "vacancy",
+    "posting_evidence": null,
+    "sources": [
+     {
+      "source_id": 3,
+      "label": "Jobicy (Europa)",
+      "url": "https://quanta.example.com/jobs/game-qa-part-time",
+      "first_seen_at": "2026-12-14T19:23:17.618Z",
+      "last_checked_at": "2026-12-14T19:23:17.618Z"
+     }
+    ],
+    "duplicates": []
+   },
+   {
+    "id": 7,
+    "fingerprint": "kestrel public services|accessibility test specialist",
+    "title": "Accessibility Test Specialist (freelance)",
+    "company": "Kestrel Public Services",
+    "description": "Freelance. Audit public-sector web forms against WCAG 2.2 and BITV, test with screen readers, write remediation tickets. German and English.",
+    "url": "https://kestrel.example.com/vacancies/accessibility-tester",
+    "apply_url": null,
+    "location_text": "Remote, Germany",
+    "location_scope": "germany",
+    "countries": [],
+    "remote_type": "remote",
+    "employment_type": "freelance",
+    "salary_min": 70,
+    "salary_max": 80,
+    "salary_currency": "EUR",
+    "salary_period": "hour",
+    "required_languages": [],
+    "posting_language": null,
+    "tags": [],
+    "published_at": "2026-12-02T00:00:00.000Z",
+    "expires_at": null,
+    "score": 74,
+    "score_breakdown": [
+     {
+      "key": "specialty",
+      "label": "Accesibilidad (título: accessibility)",
+      "points": 44
+     },
+     {
+      "key": "remote",
+      "label": "Trabajo remoto",
+      "points": 15
+     },
+     {
+      "key": "employment",
+      "label": "Contrato preferido (freelance)",
+      "points": 10
+     },
+     {
+      "key": "salary",
+      "label": "Remuneración ≈ 80 EUR/h, cumple tu mínimo",
+      "points": 5
+     }
+    ],
+    "unknowns": [],
+    "specialties": [
+     "accessibility"
+    ],
+    "status": "new",
+    "availability": "open",
+    "opportunity_id": null,
+    "manual": 1,
+    "notes": null,
+    "first_seen_at": "2026-12-14T19:23:17.622Z",
+    "last_checked_at": "2026-12-14T19:23:17.622Z",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "eligibility": "compatible",
+    "eligibility_reasons": [
+     {
+      "kind": "residence",
+      "value": "germany",
+      "field": "location",
+      "evidence": "Remote, Germany",
+      "evidence_partial": false,
+      "strength": "unclear",
+      "status": "met",
+      "label": "La fuente indica Alemania, que incluye tu residencia (Alemania)"
+     }
+    ],
+    "eligibility_override": null,
+    "eligibility_override_note": null,
+    "eligibility_override_at": null,
+    "salary_source": "manual",
+    "salary_confidence": "reliable",
+    "salary_text": null,
+    "analysis_version": 5,
+    "eligibility_basis": "no_requirements_found",
+    "seniority": null,
+    "employment_effective": "freelance",
+    "employment_evidence": null,
+    "pay_kind": "hourly",
+    "pay_conditional": 0,
+    "pay_evidence": null,
+    "posting_kind": "vacancy",
+    "posting_evidence": null,
+    "sources": [
+     {
+      "source_id": null,
+      "label": "Captura manual",
+      "url": "https://kestrel.example.com/vacancies/accessibility-tester",
+      "first_seen_at": "2026-12-14T19:23:17.622Z",
+      "last_checked_at": "2026-12-14T19:23:17.622Z"
+     }
+    ],
+    "duplicates": []
+   },
+   {
+    "id": 8,
+    "fingerprint": "redwood health us|lead qa engineer",
+    "title": "Lead QA Engineer",
+    "company": "Redwood Health US",
+    "description": "Full-time lead role. Candidates must reside in the US and be US citizens; security clearance preferred. Selenium, Java, team leadership.",
+    "url": "https://redwood.example.com/careers/lead-qa",
+    "apply_url": null,
+    "location_text": "Remote, United States",
+    "location_scope": "us_only",
+    "countries": [],
+    "remote_type": "remote",
+    "employment_type": "full_time",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": "unknown",
+    "required_languages": [],
+    "posting_language": null,
+    "tags": [],
+    "published_at": "2026-12-11T00:00:00.000Z",
+    "expires_at": null,
+    "score": 60,
+    "score_breakdown": [
+     {
+      "key": "specialty",
+      "label": "QA / testing (título: qa)",
+      "points": 55
+     },
+     {
+      "key": "remote",
+      "label": "Trabajo remoto",
+      "points": 15
+     },
+     {
+      "key": "experience",
+      "label": "Nivel Lead; tu experiencia profesional (7 años) lo cubre",
+      "points": 0
+     },
+     {
+      "key": "management",
+      "label": "Pide experiencia dirigiendo equipos; indica tus años de gestión en el perfil",
+      "points": -10
+     }
+    ],
+    "unknowns": [
+     "remuneración"
+    ],
+    "specialties": [
+     "qa_testing",
+     "automation"
+    ],
+    "status": "new",
+    "availability": "open",
+    "opportunity_id": null,
+    "manual": 0,
+    "notes": null,
+    "first_seen_at": "2026-12-14T19:23:17.629Z",
+    "last_checked_at": "2026-12-14T19:23:17.629Z",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "eligibility": "to_verify",
+    "eligibility_reasons": [
+     {
+      "kind": "residence",
+      "value": "us_only",
+      "field": "location",
+      "evidence": "Remote, United States",
+      "evidence_partial": false,
+      "strength": "unclear",
+      "status": "unmet",
+      "label": "La fuente indica Estados Unidos; resides en Alemania"
+     },
+     {
+      "kind": "residence",
+      "value": "US",
+      "strength": "preferred",
+      "status": "unmet",
+      "field": "description",
+      "evidence": "Candidates must reside in the US and be US citizens; security clearance preferred.",
+      "evidence_partial": false,
+      "label": "Exige residir en Estados Unidos; resides en Alemania"
+     },
+     {
+      "kind": "work_authorization",
+      "value": "US",
+      "strength": "preferred",
+      "status": "unmet",
+      "field": "description",
+      "evidence": "Candidates must reside in the US and be US citizens; security clearance preferred.",
+      "evidence_partial": false,
+      "label": "Exige permiso de trabajo o ciudadanía en Estados Unidos"
+     },
+     {
+      "kind": "dealbreaker",
+      "value": "security clearance",
+      "strength": "unclear",
+      "status": "unmet",
+      "field": "description",
+      "evidence": "Candidates must reside in the US and be US citizens; security clearance preferred.",
+      "evidence_partial": false,
+      "label": "Contiene «security clearance», que marcaste en tu perfil como requisito que no cumples"
+     },
+     {
+      "kind": "dealbreaker",
+      "value": "must reside in the us",
+      "strength": "unclear",
+      "status": "unmet",
+      "field": "description",
+      "evidence": "Candidates must reside in the US and be US citizens; security clearance preferred.",
+      "evidence_partial": false,
+      "label": "Contiene «must reside in the us», que marcaste en tu perfil como requisito que no cumples"
+     },
+     {
+      "kind": "management",
+      "value": "people",
+      "strength": "unclear",
+      "status": "unknown",
+      "field": "description",
+      "evidence": "Selenium, Java, team leadership.",
+      "evidence_partial": false,
+      "label": "Pide experiencia dirigiendo equipos; indica tus años de gestión en el perfil"
+     }
+    ],
+    "eligibility_override": null,
+    "eligibility_override_note": null,
+    "eligibility_override_at": null,
+    "salary_source": "structured",
+    "salary_confidence": null,
+    "salary_text": null,
+    "analysis_version": 5,
+    "eligibility_basis": null,
+    "seniority": "lead",
+    "employment_effective": "full_time",
+    "employment_evidence": null,
+    "pay_kind": "unknown",
+    "pay_conditional": 0,
+    "pay_evidence": null,
+    "posting_kind": "vacancy",
+    "posting_evidence": null,
+    "sources": [
+     {
+      "source_id": 1,
+      "label": "Remotive",
+      "url": "https://redwood.example.com/careers/lead-qa",
+      "first_seen_at": "2026-12-14T19:23:17.629Z",
+      "last_checked_at": "2026-12-14T19:23:17.629Z"
+     }
+    ],
+    "duplicates": []
+   },
+   {
+    "id": 9,
+    "fingerprint": "testwerk crowd|join our crowdtesting community",
+    "title": "Join our crowdtesting community",
+    "company": "Testwerk Crowd",
+    "description": "Join our talent community of testers. Paid per accepted bug and per test cycle; earnings depend on the bugs you find. Flexible hours, work from anywhere.",
+    "url": "https://testwerk.example.com/community/join",
+    "apply_url": null,
+    "location_text": "Worldwide",
+    "location_scope": "worldwide",
+    "countries": [],
+    "remote_type": "remote",
+    "employment_type": "freelance",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": "unknown",
+    "required_languages": [],
+    "posting_language": null,
+    "tags": [],
+    "published_at": "2026-11-14T00:00:00.000Z",
+    "expires_at": null,
+    "score": 85,
+    "score_breakdown": [
+     {
+      "key": "specialty",
+      "label": "QA / testing (título: crowdtesting)",
+      "points": 55
+     },
+     {
+      "key": "remote",
+      "label": "Trabajo remoto",
+      "points": 15
+     },
+     {
+      "key": "employment",
+      "label": "Contrato preferido (freelance)",
+      "points": 10
+     },
+     {
+      "key": "flexibility",
+      "label": "Flexibilidad horaria (flexible hours)",
+      "points": 10
+     },
+     {
+      "key": "old",
+      "label": "Publicada hace más de 30 días",
+      "points": -5
+     }
+    ],
+    "unknowns": [
+     "remuneración"
+    ],
+    "specialties": [
+     "qa_testing"
+    ],
+    "status": "new",
+    "availability": "open",
+    "opportunity_id": null,
+    "manual": 1,
+    "notes": null,
+    "first_seen_at": "2026-12-14T19:23:17.634Z",
+    "last_checked_at": "2026-12-14T19:23:17.634Z",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "eligibility": "compatible",
+    "eligibility_reasons": [
+     {
+      "kind": "residence",
+      "value": "WORLD",
+      "strength": "required",
+      "status": "met",
+      "field": "description",
+      "evidence": "Flexible hours, work from anywhere.",
+      "evidence_partial": false,
+      "label": "La descripción la abre a cualquier país"
+     },
+     {
+      "kind": "note",
+      "value": "talent_pool",
+      "strength": "preferred",
+      "status": "unknown",
+      "field": "description",
+      "evidence": "Join our talent community of testers. Paid per accepted bug and per test cycle; earnings depend on the bu",
+      "evidence_partial": false,
+      "label": "Comunidad de talento: no es una vacante activa; registrarse puede servir para proyectos futuros"
+     }
+    ],
+    "eligibility_override": "to_verify",
+    "eligibility_override_note": "Talent pool; check payout method first.",
+    "eligibility_override_at": "2026-12-14T19:23:17.707Z",
+    "salary_source": null,
+    "salary_confidence": null,
+    "salary_text": null,
+    "analysis_version": 5,
+    "eligibility_basis": "requirements_checked",
+    "seniority": null,
+    "employment_effective": "freelance",
+    "employment_evidence": null,
+    "pay_kind": "unknown",
+    "pay_conditional": 0,
+    "pay_evidence": null,
+    "posting_kind": "talent_pool",
+    "posting_evidence": "Join our talent community of testers. Paid per accepted bug and per test cycle; earnings depend on the bu",
+    "sources": [
+     {
+      "source_id": null,
+      "label": "Captura manual",
+      "url": "https://testwerk.example.com/community/join",
+      "first_seen_at": "2026-12-14T19:23:17.634Z",
+      "last_checked_at": "2026-12-14T19:23:17.634Z"
+     }
+    ],
+    "duplicates": []
+   },
+   {
+    "id": 11,
+    "fingerprint": "brightwave fintech|senior qa automation engineer playwright",
+    "title": "Senior QA Automation Engineer – Playwright",
+    "company": "Brightwave Fintech",
+    "description": "Freelance contract, 6 months, 32 h/week. Build and maintain an end-to-end test suite with Playwright and TypeScript for a payments web app. API testing, CI on GitHub Actions. Remote within the EU.",
+    "url": "https://jobs.example.com/brightwave/senior-qa-automation-playwright",
+    "apply_url": null,
+    "location_text": "Remote (EU)",
+    "location_scope": "europe",
+    "countries": [],
+    "remote_type": "remote",
+    "employment_type": "freelance",
+    "salary_min": 75,
+    "salary_max": 90,
+    "salary_currency": "EUR",
+    "salary_period": "hour",
+    "required_languages": [],
+    "posting_language": "en",
+    "tags": [],
+    "published_at": "2026-12-06T00:00:00.000Z",
+    "expires_at": null,
+    "score": 85,
+    "score_breakdown": [
+     {
+      "key": "specialty",
+      "label": "QA / testing (título: qa)",
+      "points": 55
+     },
+     {
+      "key": "remote",
+      "label": "Trabajo remoto",
+      "points": 15
+     },
+     {
+      "key": "employment",
+      "label": "Contrato preferido (freelance)",
+      "points": 10
+     },
+     {
+      "key": "experience",
+      "label": "Nivel Senior; tu experiencia profesional (7 años) lo cubre",
+      "points": 0
+     },
+     {
+      "key": "salary",
+      "label": "Remuneración ≈ 90 EUR/h, cumple tu mínimo",
+      "points": 5
+     }
+    ],
+    "unknowns": [],
+    "specialties": [
+     "qa_testing",
+     "automation",
+     "programming"
+    ],
+    "status": "new",
+    "availability": "open",
+    "opportunity_id": null,
+    "manual": 0,
+    "notes": null,
+    "first_seen_at": "2026-12-14T19:23:17.647Z",
+    "last_checked_at": "2026-12-14T19:23:17.647Z",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "eligibility": "compatible",
+    "eligibility_reasons": [
+     {
+      "kind": "residence",
+      "value": "EU",
+      "strength": "required",
+      "status": "met",
+      "field": "description",
+      "evidence": "Remote within the EU.",
+      "evidence_partial": false,
+      "label": "Residencia admitida: UE / Europa"
+     }
+    ],
+    "eligibility_override": null,
+    "eligibility_override_note": null,
+    "eligibility_override_at": null,
+    "salary_source": "structured",
+    "salary_confidence": "reliable",
+    "salary_text": null,
+    "analysis_version": 5,
+    "eligibility_basis": "requirements_checked",
+    "seniority": "senior",
+    "employment_effective": "freelance",
+    "employment_evidence": null,
+    "pay_kind": "hourly",
+    "pay_conditional": 0,
+    "pay_evidence": null,
+    "posting_kind": "vacancy",
+    "posting_evidence": null,
+    "sources": [
+     {
+      "source_id": 1,
+      "label": "Remotive",
+      "url": "https://jobs.example.com/brightwave/senior-qa-automation-playwright",
+      "first_seen_at": "2026-12-14T19:23:17.647Z",
+      "last_checked_at": "2026-12-14T19:23:17.647Z"
+     }
+    ],
+    "duplicates": []
+   },
+   {
+    "id": 12,
+    "fingerprint": "polaris payments|api test engineer rest postman",
+    "title": "API Test Engineer (REST, Postman)",
+    "company": "Polaris Payments",
+    "description": "Freelance, 3 months with extension. Contract testing between payment microservices, Postman and Pact, test data management in SQL. English, German nice to have.",
+    "url": "https://polaris.example.com/careers/api-test-engineer",
+    "apply_url": null,
+    "location_text": "Berlin or remote, Germany",
+    "location_scope": "germany",
+    "countries": [],
+    "remote_type": "hybrid",
+    "employment_type": "freelance",
+    "salary_min": 640,
+    "salary_max": 720,
+    "salary_currency": "EUR",
+    "salary_period": "day",
+    "required_languages": [],
+    "posting_language": null,
+    "tags": [],
+    "published_at": "2026-12-09T00:00:00.000Z",
+    "expires_at": null,
+    "score": 60,
+    "score_breakdown": [
+     {
+      "key": "specialty",
+      "label": "QA / testing (título: test engineer)",
+      "points": 55
+     },
+     {
+      "key": "remote",
+      "label": "Híbrido: requiere desplazamientos",
+      "points": -10
+     },
+     {
+      "key": "employment",
+      "label": "Contrato preferido (freelance)",
+      "points": 10
+     },
+     {
+      "key": "salary",
+      "label": "Remuneración ≈ 90 EUR/h, cumple tu mínimo",
+      "points": 5
+     }
+    ],
+    "unknowns": [],
+    "specialties": [
+     "qa_testing"
+    ],
+    "status": "new",
+    "availability": "open",
+    "opportunity_id": null,
+    "manual": 0,
+    "notes": null,
+    "first_seen_at": "2026-12-14T19:23:17.674Z",
+    "last_checked_at": "2026-12-14T19:23:17.674Z",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "eligibility": "compatible",
+    "eligibility_reasons": [
+     {
+      "kind": "residence",
+      "value": "germany",
+      "field": "location",
+      "evidence": "Berlin or remote, Germany",
+      "evidence_partial": false,
+      "strength": "unclear",
+      "status": "met",
+      "label": "La fuente indica Alemania, que incluye tu residencia (Alemania)"
+     }
+    ],
+    "eligibility_override": null,
+    "eligibility_override_note": null,
+    "eligibility_override_at": null,
+    "salary_source": "structured",
+    "salary_confidence": "reliable",
+    "salary_text": null,
+    "analysis_version": 5,
+    "eligibility_basis": "no_requirements_found",
+    "seniority": null,
+    "employment_effective": "freelance",
+    "employment_evidence": null,
+    "pay_kind": "daily",
+    "pay_conditional": 0,
+    "pay_evidence": null,
+    "posting_kind": "vacancy",
+    "posting_evidence": null,
+    "sources": [
+     {
+      "source_id": 4,
+      "label": "Arbeitnow",
+      "url": "https://polaris.example.com/careers/api-test-engineer",
+      "first_seen_at": "2026-12-14T19:23:17.674Z",
+      "last_checked_at": "2026-12-14T19:23:17.674Z"
+     }
+    ],
+    "duplicates": []
+   },
+   {
+    "id": 13,
+    "fingerprint": "lattice labs|test script reviewer ai assisted qa",
+    "title": "Test Script Reviewer (AI-assisted QA)",
+    "company": "Lattice Labs",
+    "description": "Freelance, flexible hours. Review generated end-to-end test scripts for correctness and flakiness, rate their quality and write short rationales. Playwright and Cypress knowledge required.",
+    "url": "https://lattice.example.com/jobs/test-script-reviewer",
+    "apply_url": null,
+    "location_text": "Remote, EU",
+    "location_scope": "europe",
+    "countries": [],
+    "remote_type": "remote",
+    "employment_type": "freelance",
+    "salary_min": 35,
+    "salary_max": 45,
+    "salary_currency": "USD",
+    "salary_period": "hour",
+    "required_languages": [],
+    "posting_language": null,
+    "tags": [],
+    "published_at": "2026-12-03T00:00:00.000Z",
+    "expires_at": null,
+    "score": 96,
+    "score_breakdown": [
+     {
+      "key": "specialty",
+      "label": "QA / testing (título: qa)",
+      "points": 55
+     },
+     {
+      "key": "remote",
+      "label": "Trabajo remoto",
+      "points": 15
+     },
+     {
+      "key": "employment",
+      "label": "Contrato preferido (freelance)",
+      "points": 10
+     },
+     {
+      "key": "flexibility",
+      "label": "Flexibilidad horaria (flexible hours)",
+      "points": 10
+     },
+     {
+      "key": "skills",
+      "label": "Competencias técnicas: cumples Playwright, Cypress",
+      "points": 6
+     }
+    ],
+    "unknowns": [
+     "remuneración comparable (otra moneda o periodo)"
+    ],
+    "specialties": [
+     "qa_testing",
+     "automation"
+    ],
+    "status": "new",
+    "availability": "open",
+    "opportunity_id": null,
+    "manual": 0,
+    "notes": null,
+    "first_seen_at": "2026-12-14T19:23:17.680Z",
+    "last_checked_at": "2026-12-14T19:23:17.680Z",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "eligibility": "compatible",
+    "eligibility_reasons": [
+     {
+      "kind": "residence",
+      "value": "europe",
+      "field": "location",
+      "evidence": "Remote, EU",
+      "evidence_partial": false,
+      "strength": "unclear",
+      "status": "met",
+      "label": "La fuente indica UE / Europa, que incluye tu residencia (Alemania)"
+     },
+     {
+      "kind": "skill",
+      "value": "playwright",
+      "strength": "required",
+      "demand": "knowledge",
+      "field": "description",
+      "evidence": "Playwright and Cypress knowledge required.",
+      "evidence_partial": false,
+      "status": "met",
+      "label": "Playwright: figura en tu experiencia profesional"
+     },
+     {
+      "kind": "skill",
+      "value": "cypress",
+      "strength": "required",
+      "demand": "knowledge",
+      "field": "description",
+      "evidence": "Playwright and Cypress knowledge required.",
+      "evidence_partial": false,
+      "status": "met",
+      "label": "Cypress: figura en tu experiencia profesional"
+     }
+    ],
+    "eligibility_override": null,
+    "eligibility_override_note": null,
+    "eligibility_override_at": null,
+    "salary_source": "structured",
+    "salary_confidence": "reliable",
+    "salary_text": null,
+    "analysis_version": 5,
+    "eligibility_basis": "requirements_checked",
+    "seniority": null,
+    "employment_effective": "freelance",
+    "employment_evidence": null,
+    "pay_kind": "hourly",
+    "pay_conditional": 0,
+    "pay_evidence": null,
+    "posting_kind": "vacancy",
+    "posting_evidence": null,
+    "sources": [
+     {
+      "source_id": 2,
+      "label": "Himalayas",
+      "url": "https://lattice.example.com/jobs/test-script-reviewer",
+      "first_seen_at": "2026-12-14T19:23:17.680Z",
+      "last_checked_at": "2026-12-14T19:23:17.680Z"
+     }
+    ],
+    "duplicates": []
+   },
+   {
+    "id": 14,
+    "fingerprint": "stadtwerke beispielstadt|werkstudent softwaretest",
+    "title": "Werkstudent Softwaretest (m/w/d)",
+    "company": "Stadtwerke Beispielstadt",
+    "description": "Werkstudententätigkeit, 15 h/Woche, nur für eingeschriebene Studierende. Manuelle Tests von Kundenportalen. Deutsch C1.",
+    "url": "https://stadtwerke.example.com/jobs/werkstudent-softwaretest",
+    "apply_url": null,
+    "location_text": "Leipzig, Germany",
+    "location_scope": "germany",
+    "countries": [],
+    "remote_type": "onsite",
+    "employment_type": "part_time",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": "unknown",
+    "required_languages": [],
+    "posting_language": null,
+    "tags": [],
+    "published_at": "2026-11-30T00:00:00.000Z",
+    "expires_at": null,
+    "score": 20,
+    "score_breakdown": [
+     {
+      "key": "specialty",
+      "label": "QA / testing (título: softwaretest)",
+      "points": 55
+     },
+     {
+      "key": "remote",
+      "label": "Presencial",
+      "points": -35
+     }
+    ],
+    "unknowns": [
+     "remuneración"
+    ],
+    "specialties": [
+     "qa_testing"
+    ],
+    "status": "new",
+    "availability": "open",
+    "opportunity_id": null,
+    "manual": 0,
+    "notes": null,
+    "first_seen_at": "2026-12-14T19:23:17.689Z",
+    "last_checked_at": "2026-12-14T19:23:17.689Z",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "eligibility": "to_verify",
+    "eligibility_reasons": [
+     {
+      "kind": "residence",
+      "value": "germany",
+      "field": "location",
+      "evidence": "Leipzig, Germany",
+      "evidence_partial": false,
+      "strength": "unclear",
+      "status": "met",
+      "label": "La fuente indica Alemania, que incluye tu residencia (Alemania)"
+     },
+     {
+      "kind": "language",
+      "value": "de",
+      "strength": "required",
+      "field": "description",
+      "evidence": "Deutsch C1.",
+      "evidence_partial": false,
+      "status": "met",
+      "label": "alemán: exige C1, tienes C1"
+     },
+     {
+      "kind": "enrollment",
+      "value": "university",
+      "strength": "required",
+      "status": "unknown",
+      "field": "title",
+      "evidence": "Werkstudent Softwaretest (m/w/d)",
+      "evidence_partial": false,
+      "label": "Exige estar matriculado en una universidad; indica en el perfil si lo estás"
+     }
+    ],
+    "eligibility_override": null,
+    "eligibility_override_note": null,
+    "eligibility_override_at": null,
+    "salary_source": "structured",
+    "salary_confidence": null,
+    "salary_text": null,
+    "analysis_version": 5,
+    "eligibility_basis": null,
+    "seniority": null,
+    "employment_effective": "part_time",
+    "employment_evidence": null,
+    "pay_kind": "unknown",
+    "pay_conditional": 0,
+    "pay_evidence": null,
+    "posting_kind": "vacancy",
+    "posting_evidence": null,
+    "sources": [
+     {
+      "source_id": 4,
+      "label": "Arbeitnow",
+      "url": "https://stadtwerke.example.com/jobs/werkstudent-softwaretest",
+      "first_seen_at": "2026-12-14T19:23:17.689Z",
+      "last_checked_at": "2026-12-14T19:23:17.689Z"
+     }
+    ],
+    "duplicates": []
+   }
+  ],
+  "staged": [
+   {
+    "id": 10,
+    "fingerprint": "northwind cloud|performance test engineer k6",
+    "title": "Performance Test Engineer (k6)",
+    "company": "Northwind Cloud",
+    "description": "Contract, 4 months. Design load and soak tests with k6 and Grafana for a managed database service, analyse bottlenecks with the platform team. English.",
+    "url": "https://northwind.example.com/jobs/performance-test-engineer",
+    "apply_url": null,
+    "location_text": "Remote, EU",
+    "location_scope": "europe",
+    "countries": [],
+    "remote_type": "remote",
+    "employment_type": "contract",
+    "salary_min": 80,
+    "salary_max": 95,
+    "salary_currency": "EUR",
+    "salary_period": "hour",
+    "required_languages": [],
+    "posting_language": "en",
+    "tags": [],
+    "published_at": "2026-12-13T00:00:00.000Z",
+    "expires_at": null,
+    "score": 63,
+    "score_breakdown": [
+     {
+      "key": "specialty",
+      "label": "QA / testing (título: test engineer): palabras genéricas sin contexto de software",
+      "points": 28
+     },
+     {
+      "key": "remote",
+      "label": "Trabajo remoto",
+      "points": 15
+     },
+     {
+      "key": "employment",
+      "label": "Contrato preferido (por contrato/proyecto)",
+      "points": 10
+     },
+     {
+      "key": "salary",
+      "label": "Remuneración ≈ 95 EUR/h, cumple tu mínimo",
+      "points": 5
+     },
+     {
+      "key": "fresh",
+      "label": "Publicada hace 3 días o menos",
+      "points": 5
+     }
+    ],
+    "unknowns": [],
+    "specialties": [
+     "qa_testing",
+     "performance"
+    ],
+    "status": "new",
+    "availability": "open",
+    "opportunity_id": null,
+    "manual": 0,
+    "notes": null,
+    "first_seen_at": "2026-12-14T19:23:17.640Z",
+    "last_checked_at": "2026-12-14T19:23:17.640Z",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "eligibility": "compatible",
+    "eligibility_reasons": [
+     {
+      "kind": "residence",
+      "value": "europe",
+      "field": "location",
+      "evidence": "Remote, EU",
+      "evidence_partial": false,
+      "strength": "unclear",
+      "status": "met",
+      "label": "La fuente indica UE / Europa, que incluye tu residencia (Alemania)"
+     }
+    ],
+    "eligibility_override": null,
+    "eligibility_override_note": null,
+    "eligibility_override_at": null,
+    "salary_source": "structured",
+    "salary_confidence": "reliable",
+    "salary_text": null,
+    "analysis_version": 5,
+    "eligibility_basis": "no_requirements_found",
+    "seniority": null,
+    "employment_effective": "contract",
+    "employment_evidence": null,
+    "pay_kind": "hourly",
+    "pay_conditional": 0,
+    "pay_evidence": null,
+    "posting_kind": "vacancy",
+    "posting_evidence": null,
+    "sources": [
+     {
+      "source_id": 2,
+      "label": "Himalayas",
+      "url": "https://northwind.example.com/jobs/performance-test-engineer",
+      "first_seen_at": "2026-12-14T19:23:17.640Z",
+      "last_checked_at": "2026-12-14T19:23:17.640Z"
+     }
+    ],
+    "duplicates": []
+   }
+  ],
+  "duplicates": [
+   {
+    "id": 1,
+    "job_a": 1,
+    "job_b": 11,
+    "similarity": 0.94,
+    "reasons": [
+     "Misma empresa (Brightwave Fintech)",
+     "Descripción similar al 94 %",
+     "Misma remuneración",
+     "Publicadas con 1 días de diferencia",
+     "Títulos distintos",
+     "Ubicación distinta: puede ser la misma oferta publicada para otro país"
+    ],
+    "decision": "suggested",
+    "primary_id": null,
+    "detected_at": null,
+    "decided_at": null
+   }
+  ]
+ },
+ "dossier": {
+  "personal": {
+   "professional_name": "Mara Lindqvist",
+   "headline": "Freelance QA & Test Automation Engineer",
+   "summary": "QA engineer with seven years in web and mobile testing. I design pragmatic test strategies, build Playwright and Cypress suites that teams keep using, and test accessibility and performance early. (Fictional demo persona.)",
+   "city": "Leipzig",
+   "country": "Germany",
+   "email": "mara.lindqvist@example.com",
+   "phone": null,
+   "updated_at": "2026-12-14 19:23:17"
+  },
+  "links": [
+   {
+    "id": 1,
+    "kind": "website",
+    "label": "Portfolio (demo)",
+    "url": "https://mara.example.com",
+    "position": 0,
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17"
+   },
+   {
+    "id": 2,
+    "kind": "github",
+    "label": "Code samples (demo)",
+    "url": "https://code.example.com/mara",
+    "position": 0,
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17"
+   }
+  ],
+  "skills": [
+   {
+    "id": 10,
+    "name": "CI/CD pipelines",
+    "category": "automation",
+    "level": "intermediate",
+    "level_basis": "self_assessed",
+    "years": null,
+    "years_basis": null,
+    "notes": null,
+    "provenance": "declared",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "archived_at": null,
+    "archived": false,
+    "terms": []
+   },
+   {
+    "id": 2,
+    "name": "Cypress",
+    "category": "automation",
+    "level": "advanced",
+    "level_basis": "self_assessed",
+    "years": 3,
+    "years_basis": "estimated",
+    "notes": null,
+    "provenance": "declared",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "archived_at": null,
+    "archived": false,
+    "terms": []
+   },
+   {
+    "id": 1,
+    "name": "Playwright",
+    "category": "automation",
+    "level": "expert",
+    "level_basis": "self_assessed",
+    "years": 4,
+    "years_basis": "estimated",
+    "notes": null,
+    "provenance": "declared",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "archived_at": null,
+    "archived": false,
+    "terms": [
+     {
+      "term": "PW",
+      "lang": null,
+      "kind": "abbreviation",
+      "status": "confirmed"
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "name": "Exploratory testing",
+    "category": "manual_testing",
+    "level": "expert",
+    "level_basis": "self_assessed",
+    "years": null,
+    "years_basis": null,
+    "notes": null,
+    "provenance": "declared",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "archived_at": null,
+    "archived": false,
+    "terms": []
+   },
+   {
+    "id": 9,
+    "name": "Python",
+    "category": "programming",
+    "level": "intermediate",
+    "level_basis": "self_assessed",
+    "years": null,
+    "years_basis": null,
+    "notes": null,
+    "provenance": "declared",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "archived_at": null,
+    "archived": false,
+    "terms": []
+   },
+   {
+    "id": 4,
+    "name": "TypeScript",
+    "category": "programming",
+    "level": "advanced",
+    "level_basis": "self_assessed",
+    "years": null,
+    "years_basis": null,
+    "notes": null,
+    "provenance": "declared",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "archived_at": null,
+    "archived": false,
+    "terms": [
+     {
+      "term": "TS",
+      "lang": null,
+      "kind": "abbreviation",
+      "status": "confirmed"
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "name": "Accessibility testing",
+    "category": "qa",
+    "level": "intermediate",
+    "level_basis": "certified",
+    "years": null,
+    "years_basis": null,
+    "notes": null,
+    "provenance": "declared",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "archived_at": null,
+    "archived": false,
+    "terms": [
+     {
+      "term": "a11y",
+      "lang": null,
+      "kind": "abbreviation",
+      "status": "confirmed"
+     },
+     {
+      "term": "WCAG",
+      "lang": null,
+      "kind": "related",
+      "status": "confirmed"
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "name": "API testing",
+    "category": "qa",
+    "level": "advanced",
+    "level_basis": "self_assessed",
+    "years": null,
+    "years_basis": null,
+    "notes": null,
+    "provenance": "declared",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "archived_at": null,
+    "archived": false,
+    "terms": [
+     {
+      "term": "API-Tests",
+      "lang": "de",
+      "kind": "label",
+      "status": "confirmed"
+     },
+     {
+      "term": "REST API testing",
+      "lang": "en",
+      "kind": "synonym",
+      "status": "confirmed"
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "name": "Load testing",
+    "category": "qa",
+    "level": "intermediate",
+    "level_basis": "self_assessed",
+    "years": null,
+    "years_basis": null,
+    "notes": null,
+    "provenance": "declared",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "archived_at": null,
+    "archived": false,
+    "terms": [
+     {
+      "term": "k6",
+      "lang": null,
+      "kind": "related",
+      "status": "proposed"
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "name": "Test strategy",
+    "category": "qa",
+    "level": "advanced",
+    "level_basis": "self_assessed",
+    "years": null,
+    "years_basis": null,
+    "notes": null,
+    "provenance": "declared",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "archived_at": null,
+    "archived": false,
+    "terms": []
+   }
+  ],
+  "experiences": [
+   {
+    "id": 1,
+    "organization": "Self-employed",
+    "role": "Freelance QA & Test Automation Engineer",
+    "activity_kind": "freelance",
+    "paid": true,
+    "engagement": "contract",
+    "work_mode": "remote",
+    "start_date": "2023-02",
+    "end_date": null,
+    "is_current": true,
+    "city": "Leipzig",
+    "country": "Germany",
+    "duties": "Test automation and exploratory testing for mobility, health-tech and logistics clients.",
+    "responsibilities": null,
+    "tools": [
+     "Playwright",
+     "Cypress",
+     "Postman",
+     "GitHub Actions",
+     "Jira"
+    ],
+    "achievements": "Reduced a nightly regression run from 3 h to 40 min by parallelising a Playwright suite.",
+    "notes": null,
+    "provenance": "declared",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "archived_at": null,
+    "client_id": null,
+    "platform_id": null,
+    "project_id": null,
+    "archived": false,
+    "skill_links": [
+     {
+      "skill_id": 1,
+      "contribution": "independent"
+     },
+     {
+      "skill_id": 2,
+      "contribution": "independent"
+     },
+     {
+      "skill_id": 3,
+      "contribution": "independent"
+     },
+     {
+      "skill_id": 8,
+      "contribution": "independent"
+     },
+     {
+      "skill_id": 10,
+      "contribution": "independent"
+     }
+    ],
+    "skill_ids": [
+     1,
+     2,
+     3,
+     8,
+     10
+    ]
+   },
+   {
+    "id": 2,
+    "organization": "Fjordline Software AB",
+    "role": "QA Engineer",
+    "activity_kind": "employment",
+    "paid": true,
+    "engagement": "full_time",
+    "work_mode": "hybrid",
+    "start_date": "2019-09",
+    "end_date": "2023-01",
+    "is_current": false,
+    "city": "Gothenburg",
+    "country": "Sweden",
+    "duties": "Manual and automated testing of a B2B logistics web platform; introduced Cypress and API contract checks.",
+    "responsibilities": null,
+    "tools": [
+     "Cypress",
+     "Postman",
+     "TestRail",
+     "SQL"
+    ],
+    "achievements": null,
+    "notes": null,
+    "provenance": "documented",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "archived_at": null,
+    "client_id": null,
+    "platform_id": null,
+    "project_id": null,
+    "archived": false,
+    "skill_links": [
+     {
+      "skill_id": 2,
+      "contribution": "independent"
+     },
+     {
+      "skill_id": 3,
+      "contribution": "independent"
+     },
+     {
+      "skill_id": 7,
+      "contribution": "independent"
+     }
+    ],
+    "skill_ids": [
+     2,
+     3,
+     7
+    ]
+   },
+   {
+    "id": 3,
+    "organization": "Nordvik Games",
+    "role": "Junior Software Tester",
+    "activity_kind": "employment",
+    "paid": true,
+    "engagement": "full_time",
+    "work_mode": "onsite",
+    "start_date": "2017-08",
+    "end_date": "2019-08",
+    "is_current": false,
+    "city": "Malmö",
+    "country": "Sweden",
+    "duties": "Regression and exploratory testing of mobile games.",
+    "responsibilities": null,
+    "tools": [
+     "Jira"
+    ],
+    "achievements": null,
+    "notes": null,
+    "provenance": "declared",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "archived_at": null,
+    "client_id": null,
+    "platform_id": null,
+    "project_id": null,
+    "archived": false,
+    "skill_links": [
+     {
+      "skill_id": 7,
+      "contribution": "independent"
+     }
+    ],
+    "skill_ids": [
+     7
+    ]
+   }
+  ],
+  "education": [
+   {
+    "id": 1,
+    "institution": "Lund Technical University",
+    "programme": "BSc Computer Science",
+    "level": "bachelor",
+    "status": "completed",
+    "qualification": "Bachelor of Science",
+    "start_date": "2014",
+    "end_date": "2017",
+    "city": "Lund",
+    "country": "Sweden",
+    "description": null,
+    "provenance": "documented",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "archived_at": null,
+    "archived": false,
+    "skill_links": [
+     {
+      "skill_id": 9,
+      "contribution": "independent"
+     }
+    ],
+    "skill_ids": [
+     9
+    ]
+   }
+  ],
+  "credentials": [
+   {
+    "id": 1,
+    "kind": "certification",
+    "title": "Certified Tester Foundation Level (demo)",
+    "issuer": "Example Testing Board",
+    "issued_date": "2018-05",
+    "expires_date": null,
+    "credential_id": null,
+    "verification_url": null,
+    "document_status": "available",
+    "hours": null,
+    "description": null,
+    "provenance": "documented",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "archived_at": null,
+    "expiry_state": "none",
+    "archived": false,
+    "skill_links": [
+     {
+      "skill_id": 8,
+      "contribution": "independent"
+     }
+    ],
+    "skill_ids": [
+     8
+    ]
+   },
+   {
+    "id": 2,
+    "kind": "course",
+    "title": "Web Accessibility Auditing",
+    "issuer": "Open Learning Example",
+    "issued_date": "2024-03",
+    "expires_date": null,
+    "credential_id": null,
+    "verification_url": null,
+    "document_status": "available",
+    "hours": 40,
+    "description": null,
+    "provenance": "documented",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "archived_at": null,
+    "expiry_state": "none",
+    "archived": false,
+    "skill_links": [
+     {
+      "skill_id": 5,
+      "contribution": "independent"
+     }
+    ],
+    "skill_ids": [
+     5
+    ]
+   },
+   {
+    "id": 3,
+    "kind": "self_study",
+    "title": "k6 load testing (self-study)",
+    "issuer": null,
+    "issued_date": "2025",
+    "expires_date": null,
+    "credential_id": null,
+    "verification_url": null,
+    "document_status": "not_available",
+    "hours": null,
+    "description": null,
+    "provenance": "declared",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "archived_at": null,
+    "expiry_state": "none",
+    "archived": false,
+    "skill_links": [
+     {
+      "skill_id": 6,
+      "contribution": "assisted"
+     }
+    ],
+    "skill_ids": [
+     6
+    ]
+   }
+  ],
+  "projects": [
+   {
+    "id": 2,
+    "name": "Accessible forms checklist",
+    "kind": "personal",
+    "status": "completed",
+    "role": null,
+    "description": "A checklist and test page for accessible form validation messages.",
+    "goal": null,
+    "start_date": null,
+    "end_date": null,
+    "technologies": [
+     "HTML",
+     "axe-core"
+    ],
+    "features": null,
+    "problems_solved": null,
+    "results": null,
+    "links": [],
+    "provenance": "declared",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "archived_at": null,
+    "archived": false,
+    "skill_links": [
+     {
+      "skill_id": 5,
+      "contribution": "assisted"
+     }
+    ],
+    "skill_ids": [
+     5
+    ]
+   },
+   {
+    "id": 1,
+    "name": "flaky-radar",
+    "kind": "open_source",
+    "status": "active",
+    "role": "Maintainer",
+    "description": "Small CLI that reads Playwright JSON reports and lists tests whose results change between runs.",
+    "goal": null,
+    "start_date": null,
+    "end_date": null,
+    "technologies": [
+     "TypeScript",
+     "Playwright",
+     "Node.js"
+    ],
+    "features": null,
+    "problems_solved": null,
+    "results": null,
+    "links": [
+     {
+      "label": "Repository (demo)",
+      "url": "https://code.example.com/mara/flaky-radar"
+     }
+    ],
+    "provenance": "declared",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "archived_at": null,
+    "archived": false,
+    "skill_links": [
+     {
+      "skill_id": 1,
+      "contribution": "independent"
+     },
+     {
+      "skill_id": 4,
+      "contribution": "independent"
+     }
+    ],
+    "skill_ids": [
+     1,
+     4
+    ]
+   }
+  ],
+  "languages": [
+   {
+    "id": 1,
+    "code": "sv",
+    "level": "native",
+    "level_basis": "self_assessed",
+    "credential_id": null,
+    "certificate": null,
+    "notes": null,
+    "provenance": "declared",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "archived_at": null,
+    "archived": false
+   },
+   {
+    "id": 2,
+    "code": "en",
+    "level": "C2",
+    "level_basis": "certified",
+    "credential_id": null,
+    "certificate": "Cambridge C2 Proficiency (demo)",
+    "notes": null,
+    "provenance": "documented",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "archived_at": null,
+    "archived": false
+   },
+   {
+    "id": 3,
+    "code": "de",
+    "level": "C1",
+    "level_basis": "self_assessed",
+    "credential_id": null,
+    "certificate": null,
+    "notes": null,
+    "provenance": "declared",
+    "created_at": "2026-12-14 19:23:17",
+    "updated_at": "2026-12-14 19:23:17",
+    "archived_at": null,
+    "archived": false
+   }
+  ]
+ }
+}

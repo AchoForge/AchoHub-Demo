@@ -1,66 +1,143 @@
-# AchoHub — AI Operations Sandbox
+# AchoHub — Demo
 
-**Human-supervised administrative automation, with controlled autonomy and traceable execution.**
+**The real AchoHub interface, running on a simulated backend in your browser, with synthetic data.**
 
-A public engineering portfolio demonstration by AchoForge. This standalone browser application illustrates selected design principles from the private AchoHub / Alina Clover project: human oversight, deduplication, explicit decision capture, policy enforcement and auditability.
+**Live demo:** https://achoforge.github.io/AchoHub-Demo/
 
-## Try it
+AchoHub is a private, self-hosted administration hub for a freelance professional: job discovery, applications,
+agenda, clients, projects, hours, income and wallets, a professional dossier, and the persistent backend of
+*Alina Clover*, an AI assistant that works on those records under the owner's supervision. This repository is a
+sanitized, frontend-only distribution of AchoHub made for portfolio review. Everything you see is fictional, and
+nothing leaves your browser.
 
-Open [index.html](index.html) locally in a browser (download the repository if needed). No installation, build, account, API key, server or internet connection is necessary. Everything is simulated with synthetic data. Refresh or use **Reset demo** to start again. **Export trace** saves the current simulated state as JSON.
+![Dashboard](docs/screenshots/dashboard-light.png)
 
-## Suggested walkthrough (about two minutes)
+| Simulate Alina activity | Alina's decisions (Dark) | Gremio theme |
+| --- | --- | --- |
+| ![Simulation panel](docs/screenshots/simulate-light.png) | ![Decision inbox, dark theme](docs/screenshots/decisions-dark.png) | ![Decision inbox, Gremio theme](docs/screenshots/decisions-gremio.webp) |
 
-1. Process the assessment notice. The fictional application advances and one before/after audit entry appears.
-2. Replay it. The duplicate count increases, but the audit count does not.
-3. Review the offer twice. One exception is created and reused; the application remains unchanged.
-4. Approve the internal follow-up. The decision becomes pending execution, not resolved.
-5. Pause writes, attempt execution and observe the refusal. The decision remains pending.
-6. Resume writes, retry execution, and inspect the resulting audit entry and operation trace.
-7. Optional: set level 0/1 or revoke domain write consent to explore the authorization boundary.
+## What is real and what is simulated
 
-## Architecture and engineering decisions
-
-The private AchoHub project is an administrative backend for Alina Clover, with a React interface, Node.js server, SQLite persistence and narrowly scoped MCP tools through AchoBridge.
-
-| Component | Responsibility |
+| Real (same code as the private application) | Simulated (demo only) |
 | --- | --- |
-| Alina Clover | AI-assisted reasoning and administrative workflows |
-| AchoBridge | Controlled interface to administrative tools |
-| AchoHub | Persistent records, policy enforcement, decision inbox and audit |
+| React pages, components, layout, navigation, forms and validation messages | The HTTP API: an in-browser mock with the same routes and response shapes, stored in `localStorage` |
+| Light, Dark, Automatic and Gremio themes, with their artwork | Alina Clover: a fixed script, not an AI model |
+| The autonomy model (ADR 0054) and the decision inbox (ADR 0055) as the owner sees them | AchoBridge (the MCP tool layer): the same permission and policy checks, as plain function calls |
+| The original Spanish interface | The English translation: a dictionary layer added for this demo |
 
-The key principle is to separate the assistant's proposed action, the owner's decision, the effective authorization and the execution result.
+There is no server, database, account, API key, AI model, e-mail access, job-board request, payment or analytics.
+The built page carries a Content Security Policy with `connect-src 'self'`, so the browser itself refuses any request
+to another origin. **Reset demo data** (sidebar) restores the initial state at any time.
 
-- **Deduplication:** repeated inputs should not duplicate business records or pending decisions.
-- **Autonomy:** observation and proposal levels do not permit covered domain writes. Supervised and delegated levels still require consent.
-- **Human oversight:** exceptions requiring judgment are kept separate from routine work.
-- **Execution safety:** a recorded decision cannot override revoked consent or an administrative pause.
-- **Auditability:** successful domain changes record before/after values and a reference; failed operations and read-only work belong in the operation trace.
-- **Concurrency:** revision checks reject stale decisions and execution attempts.
+## Five-minute walkthrough
 
-## Scope and limitations
+1. Open the demo. The intro explains what is simulated. English is the default; **Español (original)** in the sidebar
+   switches to the original interface.
+2. Click **Alina Clover** (bottom right) to open **Simulate Alina activity**.
+3. **A — assessment invitation.** Alina matches the fictional e-mail to the Helio application, adds a timeline event,
+   moves the stage to *Assessment* and creates an Agenda task.
+4. **B — the same notification again.** The request keys match, so AchoHub answers with the existing records and
+   nothing changes.
+5. **C — contract offer.** Alina cannot decide this alone: an exception appears in **Alina's decisions** with
+   evidence, a recommendation, the reasoning, a priority, a due date and the related application.
+6. **D — execution.** Answer the Brightwave decision (*View and decide → Answer*). In **Preferences → Alina's
+   autonomy**, press **Pause**, then run *Execute*: AchoHub refuses the write, the outcome is recorded as failed and
+   the decision stays available. Resume and run *Execute* again: the follow-up task is created and the decision is
+   resolved. Revoking the Agenda write permission (Preferences → AchoBridge) has the same effect.
+7. **E — audit and revert.** **Alina's changes** lists every write with before/after values, the reason and the
+   evidence reference. Revert one and the previous values come back.
 
-This public sample is independently written in HTML/CSS/JavaScript. It uses an in-memory deterministic state machine and does not contain production source, infrastructure settings, credentials, actual records or real AI calls. It does not reproduce server-side authentication or database guarantees. The operation trace is an illustrative preview, not a claim that the persistent activity journal is deployed. No external actions, messages, contracts or financial transactions are performed.
+Also worth a look: Discovery (scored job offers, duplicates, sources), the professional dossier, Finance and Wallets
+(platform → intermediary → bank transfers with fees and exchange rates), and the Gremio theme in Preferences.
 
-The project follows an AI-assisted engineering workflow involving human requirements, architectural decisions, implementation, review and testing. This demonstration is intended to illustrate that approach, not to imply that all source code was written manually.
+The earlier standalone walkthrough is still available at [`/sandbox/`](https://achoforge.github.io/AchoHub-Demo/sandbox/)
+(source in [`sandbox/`](sandbox/)).
 
-## Verify the simulation
+## Architecture
 
-With Node.js 20+ installed, run:
-
-```sh
-node --test test.mjs
+```
+            Private AchoHub                                     This demo
+ ┌──────────────────────────────────┐          ┌──────────────────────────────────────────┐
+ │ React UI (client/src)            │──export─▶│ app/src  (allow-listed copy, comments    │
+ │                                  │          │           removed)                        │
+ │ Node.js API + SQLite             │          │ src/demo/server  (mock API, localStorage) │
+ │ AchoBridge (MCP tools for Alina) │          │ src/demo/alina   (scripted Alina)         │
+ │ Alina Clover (AI assistant)      │          │ src/demo/i18n    (English layer)          │
+ └──────────────────────────────────┘          └──────────────────────────────────────────┘
 ```
 
-Tests exercise duplicate notices, duplicate exceptions, decision/execution separation, pause/retry, consent and autonomy levels, stale revision, and closed exception replay.
+- **AchoHub** keeps the records, enforces the owner's policy, holds the decision inbox and the audit trail.
+- **AchoBridge** is the narrow tool interface through which Alina reads and writes. Every write names its area and
+  needs the owner's permission (consent) and a sufficient autonomy level; a global pause stops all administrative
+  writes. Writes are idempotent by request key.
+- **Alina Clover** is the assistant. Routine work within her permissions she does and reports; anything ambiguous or
+  personal goes to the owner as a decision. A decision is not its execution: an approved decision still has to pass
+  the policy when Alina executes it.
+- Autonomy levels per area: **0 Observe**, **1 Propose**, **2 Supervised**, **3 Delegated**. Permissions, pause,
+  decisions and execution are separate concepts, and the demo keeps them separate. In the demo these checks only
+  guard simulated data in your browser; they are not a security boundary.
 
-## Repository layout
+### Repository layout
 
-- `index.html` — self-contained interface, simulation engine and JSON export.
-- `test.mjs` — dependency-free tests of the embedded state machine.
-- `README.md` — walkthrough, engineering context and limitations.
+| Path | Contents |
+| --- | --- |
+| `app/src/` | Reviewed copy of the original frontend (71 allow-listed files), generated by `tools/export-frontend.mjs` |
+| `src/App.jsx`, `src/overrides/` | Demo shell (badge, language, reset, intro) and the few replaced components |
+| `src/demo/api.js` | Drop-in replacement of the original API client; routes every call to the mock |
+| `src/demo/server/` | Mock backend: router, transactions, policy, inbox, applications, agenda, finance, dossier, discovery |
+| `src/demo/seed/` | Synthetic seed, created through the mock API itself and dated relative to today |
+| `src/demo/alina/` | Scripted scenarios A–E |
+| `src/demo/i18n/` | Spanish → English dictionary and DOM translator |
+| `sandbox/` | Earlier standalone sandbox, served at `/sandbox/` |
+| `tools/` | Export, string extraction and privacy check |
+| `test/` | Unit tests of the mock and an end-to-end browser test |
 
-## Static hosting
+Imports of replaced files are redirected by a small Vite plugin (`vite.config.js`), so the original pages run
+unchanged.
 
-The demo is ready for GitHub Pages from the main branch and repository root. No live backend or secrets are needed.
+## Development
 
-All scenario names, amounts, identifiers and records are synthetic. This sample is a technical portfolio artifact, not a service for processing real data.
+Requires Node.js 22 or newer.
+
+```bash
+npm ci
+npm run dev            # http://127.0.0.1:5174
+npm run build          # static site in dist/ (relative paths, hash routing)
+npm run preview        # http://127.0.0.1:4174
+```
+
+## Tests
+
+```bash
+npm test               # mock API and scenarios A–E (node:test), plus the sandbox state machine
+npm run build
+npm run check:privacy  # sources and dist/: secrets, private addresses, infrastructure names, unknown hosts,
+                       # real e-mail addresses, source maps, env/database files, image metadata
+npx playwright install chromium   # once
+npm run test:e2e       # every page, themes, persistence, scenarios A–E, pause, revert, reset, language,
+                       # no console errors and no request outside the demo
+```
+
+The GitHub Actions workflow (`.github/workflows/pages.yml`) runs all of them before publishing `dist/` to Pages.
+
+## Public versus private
+
+The private repository stays private. Only the files listed in `tools/export-frontend.mjs` are copied, and only
+after review; their comments are removed during export. Not included: the server, database and migrations, backups,
+AchoBridge and its MCP configuration, the Alina Clover plugin and its instructions, deployment and infrastructure
+files, the cloud Agenda, Discord and calendar integrations, environment files, documentation and the git history.
+Example texts that named real services are replaced during export by rules kept outside this repository. All people,
+companies, addresses and records in the demo are invented; web addresses use `example.com`.
+
+## How this was built
+
+AchoHub is designed and directed by its owner, a QA and test-automation professional, and implemented with AI
+coding assistants (Claude Code and OpenAI Codex) working from written specifications. The owner sets the
+requirements, takes the architectural decisions (recorded as ADRs), reviews the changes and decides what is merged and
+deployed. This demo was put together the same way: the owner specified what to show and what must stay private,
+Claude Code built the export, the mock backend, the synthetic data, the translation layer and the tests, and the owner
+reviewed the result before publication.
+
+## License
+
+No license has been chosen for this repository yet.

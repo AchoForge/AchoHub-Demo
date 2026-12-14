@@ -1,0 +1,722 @@
+@font-face {
+  font-family: "Cinzel";
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url(../assets/fonts/cinzel-latin-wght.woff2) format("woff2");
+}
+:root[data-theme=gremio] {
+  --font-display:
+    "Cinzel",
+    Georgia,
+    "Times New Roman",
+    serif;
+  --font-paper:
+    Georgia,
+    "Times New Roman",
+    serif;
+  --mission-width: 276px;
+  --shadow-deep: #0a0401cc;
+  --shadow-soft: #14080366;
+  --seal-text-light: #f7e7bf;
+  --seal-text-dark: #24150a;
+  --wood-band: #3a2110;
+  --on-wood: #f0d9a0;
+  --field-bg: #f6e8c6;
+  --tex-stone: url(../assets/gremio/stone-wall.webp);
+  --tex-wood: url(../assets/gremio/wood.webp);
+  --tex-plank: url(../assets/gremio/wood-plank.webp);
+  --tex-plaque: url(../assets/gremio/title-plaque.webp);
+  --paper-head: url(../assets/gremio/parchment-head.webp);
+  --paper-body: url(../assets/gremio/parchment-body.webp);
+  --paper-foot: url(../assets/gremio/parchment-foot.webp);
+}
+:root[data-theme=gremio] body {
+  background: var(--bg) var(--tex-stone) repeat;
+}
+:root[data-theme=gremio] .sidebar {
+  background: var(--surface) var(--tex-wood) center / 420px auto repeat;
+  border-right: 3px solid var(--border);
+  box-shadow: 4px 0 14px var(--shadow-deep);
+}
+:root[data-theme=gremio] .brand {
+  font-family: var(--font-display);
+  letter-spacing: 0.04em;
+}
+:root[data-theme=gremio] .sidebar a.active {
+  font-weight: 700;
+}
+:root[data-theme=gremio] .page-header h1 {
+  display: inline-block;
+  min-width: min(100%, 360px);
+  margin-bottom: 18px;
+  padding: 16px 44px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-align: center;
+  background: var(--surface) var(--tex-plaque) center / 100% 100% no-repeat;
+  border-radius: 4px;
+}
+:root[data-theme=gremio] :is(h2, .tabs button) {
+  font-family: var(--font-display);
+  letter-spacing: 0.02em;
+}
+:root[data-theme=gremio] .tabs {
+  flex-wrap: wrap;
+  border-bottom-color: var(--border);
+}
+:root[data-theme=gremio] .toolbar {
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface) var(--tex-plank) center / cover;
+}
+:root[data-theme=gremio] :is(.card, .form-doc) .toolbar {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+:root[data-theme=gremio] .view-switch {
+  display: inline-flex;
+}
+:root[data-theme=gremio] .view-switch button {
+  border-radius: 0;
+}
+:root[data-theme=gremio] .view-switch button:first-child {
+  border-radius: 6px 0 0 6px;
+}
+:root[data-theme=gremio] .view-switch button:last-child {
+  border-left: 0;
+  border-radius: 0 6px 6px 0;
+}
+:root[data-theme=gremio] .view-switch button.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-text);
+}
+:root[data-theme=gremio] .link-button {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+:root[data-theme=gremio] .link-button:hover {
+  text-decoration: underline;
+}
+:root[data-theme=gremio] .card {
+  padding: 16px 18px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--surface);
+  box-shadow: 0 6px 14px var(--shadow-soft);
+}
+:root[data-theme=gremio] :is(.card, .form-doc, .mission-card) {
+  accent-color: var(--accent);
+}
+:root[data-theme=gremio] :is(.card, .form-doc) th {
+  background: var(--bg);
+  color: var(--text);
+}
+:root[data-theme=gremio] .stats .card.stat {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 18px 14px 16px;
+  border: 0;
+  border-radius: 2px;
+  text-align: center;
+  background: var(--surface) var(--paper-body) center / 100% 100% no-repeat;
+}
+:root[data-theme=gremio] .stats .card.stat span {
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+:root[data-theme=gremio] .stats .card.stat strong {
+  display: block;
+  margin-top: 6px;
+  font-family: var(--font-display);
+  font-size: 2.2rem;
+  line-height: 1.1;
+}
+:root[data-theme=gremio] .card.notice-board {
+  background: var(--surface) var(--tex-plank) center / cover;
+}
+:root[data-theme=gremio] .notice-list {
+  display: grid;
+  gap: 8px;
+  padding: 0;
+  list-style: none;
+}
+:root[data-theme=gremio] .notice-list > li {
+  padding: 10px 14px 10px 48px;
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  background: var(--surface) url(../assets/gremio/seal-gold.webp) 12px center / 24px auto no-repeat;
+  box-shadow: 0 3px 6px var(--shadow-soft);
+}
+:root[data-theme=gremio] :is(.card.table-wrap, .card.table-card) {
+  border: 8px solid var(--border);
+  border-image: var(--tex-wood) 60 / 8px round;
+  border-radius: 0;
+}
+:root[data-theme=gremio] .card.table-wrap {
+  padding: 0;
+}
+:root[data-theme=gremio] .card.table-card {
+  padding: 14px 16px;
+}
+:root[data-theme=gremio] .form-documents {
+  display: grid;
+  gap: 18px;
+  max-width: 1100px;
+}
+:root[data-theme=gremio] .form-doc {
+  padding: 0 22px 20px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--surface);
+  box-shadow: 0 6px 14px var(--shadow-soft);
+}
+:root[data-theme=gremio] :is(.form-doc > h2:first-child, .form-doc > h3:first-child) {
+  margin: 0 -22px 16px;
+  padding: 10px 22px;
+  border-radius: 3px 3px 0 0;
+  background: var(--wood-band) var(--tex-plank) center / cover;
+  color: var(--on-wood);
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  letter-spacing: 0.03em;
+}
+:root[data-theme=gremio] .card.form > h2:first-child {
+  margin: -16px -18px 16px;
+  padding: 10px 18px;
+  border-radius: 3px 3px 0 0;
+  background: var(--wood-band) var(--tex-plank) center / cover;
+  color: var(--on-wood);
+}
+:root[data-theme=gremio] :is(.form-doc, .card) :is(input[type=text], input[type=search], input[type=number], input[type=date], select, textarea) {
+  border-color: var(--border);
+  background: var(--field-bg);
+  color: var(--text);
+}
+:root[data-theme=gremio] :is(.form-doc, .card) :is(input, textarea)::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+:root[data-theme=gremio] :is(.form-doc, .card.form) label > span:first-child {
+  font-weight: 600;
+}
+:root[data-theme=gremio] :is(.form-doc, .card.form) legend {
+  font-weight: 700;
+}
+:root[data-theme=gremio] :is(.form-doc, .card.form) input[type=checkbox] {
+  width: 18px;
+  height: 18px;
+}
+:root[data-theme=gremio] .form-documents__actions {
+  position: sticky;
+  bottom: 0;
+  z-index: 3;
+  margin: 0;
+  padding: 12px 16px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--surface) var(--tex-plank) center / cover;
+}
+:root[data-theme=gremio] .mission-board {
+  margin: 8px 0 20px;
+}
+:root[data-theme=gremio] .mission-board__head {
+  display: grid;
+  grid-template-columns: minmax(61px, 1fr) 451px minmax(61px, 1fr);
+  height: 220px;
+}
+:root[data-theme=gremio] .mission-board__head span:nth-child(1) {
+  background: url(../assets/gremio/board-head-left.webp) left top no-repeat, url(../assets/gremio/board-head-left-fill.webp) left top repeat-x;
+}
+:root[data-theme=gremio] .mission-board__head span:nth-child(2) {
+  background: url(../assets/gremio/board-head-center.webp) center top no-repeat;
+}
+:root[data-theme=gremio] .mission-board__head span:nth-child(3) {
+  background: url(../assets/gremio/board-head-right.webp) right top no-repeat, url(../assets/gremio/board-head-right-fill.webp) right top repeat-x;
+}
+:root[data-theme=gremio] .mission-board--plain .mission-board__head {
+  grid-template-columns: 61px 1fr 61px;
+  height: 120px;
+}
+:root[data-theme=gremio] .mission-board--plain .mission-board__head span:nth-child(2) {
+  background: url(../assets/gremio/board-head-left-fill.webp) left top repeat-x;
+}
+:root[data-theme=gremio] .mission-board__body {
+  padding: 4px 62px 28px;
+  background:
+    url(../assets/gremio/board-side-left.webp) left top no-repeat,
+    url(../assets/gremio/board-side-right.webp) right top no-repeat,
+    url(../assets/gremio/board-side-left-fill.webp) left top repeat-y,
+    url(../assets/gremio/board-side-right-fill.webp) right top repeat-y,
+    var(--surface) url(../assets/gremio/board-planks.webp) center top repeat;
+  box-shadow: 0 18px 24px var(--shadow-deep);
+}
+:root[data-theme=gremio] .mission-board__foot {
+  display: grid;
+  grid-template-columns: 60px 1fr 60px;
+  height: 71px;
+}
+:root[data-theme=gremio] .mission-board__foot span:nth-child(1) {
+  background: url(../assets/gremio/board-foot-left.webp) left top no-repeat;
+}
+:root[data-theme=gremio] .mission-board__foot span:nth-child(2) {
+  background: url(../assets/gremio/board-foot-fill.webp) left top / auto 100% repeat-x;
+}
+:root[data-theme=gremio] .mission-board__foot span:nth-child(3) {
+  background: url(../assets/gremio/board-foot-right.webp) right top no-repeat;
+}
+:root[data-theme=gremio] .mission-board__title {
+  margin: 0 0 14px;
+  text-align: center;
+}
+:root[data-theme=gremio] .board-pager {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: fit-content;
+  margin: 0 auto 18px;
+  padding: 6px 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface) var(--tex-plank) center / cover;
+  font-size: 0.9rem;
+}
+:root[data-theme=gremio] .board-pager:last-child {
+  margin: 22px auto 0;
+}
+:root[data-theme=gremio] .mission-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, var(--mission-width));
+  justify-content: center;
+  gap: 18px;
+}
+:root[data-theme=gremio] .mission-card {
+  display: flex;
+  flex-direction: column;
+  width: var(--mission-width);
+  min-width: 0;
+  cursor: pointer;
+  font-family: var(--font-paper);
+  filter: drop-shadow(0 8px 9px var(--shadow-soft));
+}
+:root[data-theme=gremio] .mission-card.selected {
+  outline: 3px solid var(--accent);
+  outline-offset: 4px;
+}
+:root[data-theme=gremio] .mission-card__head {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 54px;
+  grid-template-rows: auto 1fr;
+  gap: 2px 10px;
+  height: 140px;
+  margin-bottom: -10px;
+  padding: 34px 26px 8px;
+  background: var(--paper-head) center / 100% 100% no-repeat;
+}
+:root[data-theme=gremio] .mission-card__number {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text);
+}
+:root[data-theme=gremio] .mission-card__priority {
+  margin-left: 8px;
+  font-family: var(--font-display);
+  font-weight: 700;
+}
+:root[data-theme=gremio] .rank-critical .mission-card__priority {
+  color: var(--rank-critical);
+}
+:root[data-theme=gremio] .rank-high .mission-card__priority {
+  color: var(--rank-high);
+}
+:root[data-theme=gremio] .rank-medium .mission-card__priority {
+  color: var(--rank-medium);
+}
+:root[data-theme=gremio] .rank-low .mission-card__priority {
+  color: var(--rank-low);
+}
+:root[data-theme=gremio] .rank-none .mission-card__priority {
+  color: var(--muted);
+}
+:root[data-theme=gremio] .mission-card__title {
+  grid-column: 1 / 3;
+  align-self: center;
+  margin: 2px 0 0;
+  overflow: hidden;
+  text-align: center;
+  font-size: 1rem;
+  line-height: 1.15;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+:root[data-theme=gremio] .mission-card__title .link-button {
+  font-weight: 700;
+  text-align: center;
+}
+:root[data-theme=gremio] .mission-card__rank {
+  grid-column: 2;
+  grid-row: 1;
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  margin: -14px -12px 0 0;
+  background: center / contain no-repeat;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--seal-text-light);
+  text-shadow: 0 1px 2px var(--shadow-deep);
+}
+:root[data-theme=gremio] .rank-critical .mission-card__rank {
+  background-image: url(../assets/gremio/seal-violet.webp);
+}
+:root[data-theme=gremio] .rank-high .mission-card__rank {
+  background-image: url(../assets/gremio/seal-red.webp);
+}
+:root[data-theme=gremio] .rank-medium .mission-card__rank {
+  background-image: url(../assets/gremio/seal-gold.webp);
+  color: var(--seal-text-dark);
+  text-shadow: none;
+}
+:root[data-theme=gremio] .rank-low .mission-card__rank {
+  background-image: url(../assets/gremio/seal-gray.webp);
+}
+:root[data-theme=gremio] .rank-none .mission-card__rank {
+  color: var(--muted);
+  text-shadow: none;
+}
+:root[data-theme=gremio] .mission-card__body {
+  position: relative;
+  z-index: 1;
+  height: 218px;
+  padding: 18px 28px;
+  overflow: hidden;
+  font-size: 0.88rem;
+  background: var(--paper-body) center / 100% 100% no-repeat;
+}
+:root[data-theme=gremio] .mission-card__requester {
+  margin: 0 0 6px;
+}
+:root[data-theme=gremio] .mission-card__requester strong {
+  color: var(--danger);
+}
+:root[data-theme=gremio] .mission-card__lines {
+  display: grid;
+  gap: 2px;
+  margin: 0;
+  padding: 6px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+:root[data-theme=gremio] .mission-card__lines div {
+  display: grid;
+  grid-template-columns: 6.5em minmax(0, 1fr);
+  gap: 6px;
+}
+:root[data-theme=gremio] .mission-card__lines dt {
+  font-weight: 700;
+  color: var(--text);
+}
+:root[data-theme=gremio] .mission-card__lines dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+:root[data-theme=gremio] .mission-card__reason {
+  margin: 6px 0 0;
+  overflow: hidden;
+  color: var(--warning);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+:root[data-theme=gremio] :is(.eligibility-incompatible .mission-card__reason, .mission-card__overdue) {
+  color: var(--danger);
+}
+:root[data-theme=gremio] .mission-card__foot {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  align-content: center;
+  justify-content: space-between;
+  gap: 6px;
+  height: 104px;
+  margin-top: -14px;
+  padding: 24px 26px 18px;
+  background: var(--paper-foot) center / 100% 100% no-repeat;
+}
+:root[data-theme=gremio] .mission-card__verdict {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  font-size: 0.85rem;
+}
+:root[data-theme=gremio] .mission-card__seal {
+  width: 26px;
+  height: 26px;
+  background: center / contain no-repeat;
+}
+:root[data-theme=gremio] .mission-card__seal:is(.seal-compatible, .seal-green) {
+  background-image: url(../assets/gremio/seal-green.webp);
+}
+:root[data-theme=gremio] .mission-card__seal:is(.seal-to_verify, .seal-gray) {
+  background-image: url(../assets/gremio/seal-gray.webp);
+}
+:root[data-theme=gremio] .mission-card__seal:is(.seal-incompatible, .seal-red) {
+  background-image: url(../assets/gremio/seal-red.webp);
+}
+:root[data-theme=gremio] .mission-card__seal.seal-gold {
+  background-image: url(../assets/gremio/seal-gold.webp);
+}
+:root[data-theme=gremio] .mission-card__seal.seal-violet {
+  background-image: url(../assets/gremio/seal-violet.webp);
+}
+:root[data-theme=gremio] .eligibility-compatible .mission-card__verdict strong {
+  color: var(--success);
+}
+:root[data-theme=gremio] .eligibility-to_verify .mission-card__verdict strong {
+  color: var(--warning);
+}
+:root[data-theme=gremio] .eligibility-incompatible .mission-card__verdict strong {
+  color: var(--danger);
+}
+:root[data-theme=gremio] .mission-card__state {
+  color: var(--muted);
+}
+:root[data-theme=gremio] .mission-card__state::before {
+  content: "\b7  ";
+}
+:root[data-theme=gremio] .mission-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+:root[data-theme=gremio] .mission-card__actions :is(button, .button-link) {
+  padding: 3px 9px;
+  border-color: var(--border);
+  background: transparent;
+  font-family: var(--font-paper);
+  font-size: 0.85rem;
+}
+:root[data-theme=gremio] .mission-card.eligibility-incompatible :is(.mission-card__head, .mission-card__body, .mission-card__foot) {
+  background: none;
+}
+:root[data-theme=gremio] .mission-card.eligibility-incompatible :is(.mission-card__head, .mission-card__body, .mission-card__foot)::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  filter: saturate(0.25) brightness(0.92);
+  background: center / 100% 100% no-repeat;
+}
+:root[data-theme=gremio] .mission-card.eligibility-incompatible .mission-card__head::before {
+  background-image: var(--paper-head);
+}
+:root[data-theme=gremio] .mission-card.eligibility-incompatible .mission-card__body::before {
+  background-image: var(--paper-body);
+}
+:root[data-theme=gremio] .mission-card.eligibility-incompatible .mission-card__foot::before {
+  background-image: var(--paper-foot);
+}
+:root[data-theme=gremio] .mission-card.eligibility-incompatible .mission-card__rank {
+  filter: grayscale(0.85);
+}
+:root[data-theme=gremio] .opportunity-card .mission-card__head {
+  grid-template-columns: minmax(0, 1fr);
+}
+:root[data-theme=gremio] .opportunity-card .mission-card__title {
+  grid-column: 1;
+}
+:root[data-theme=gremio] .opportunity-card .mission-card__lines dd {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+@media (max-width: 720px) {
+  :root[data-theme=gremio] .page-header h1 {
+    min-width: 0;
+    padding: 12px 24px;
+  }
+  :root[data-theme=gremio] .form-doc {
+    padding: 0 14px 16px;
+  }
+  :root[data-theme=gremio] :is(.form-doc > h2:first-child, .form-doc > h3:first-child) {
+    margin: 0 -14px 14px;
+    padding: 10px 14px;
+  }
+  :root[data-theme=gremio] .mission-board__head {
+    grid-template-columns: 30px minmax(0, 1fr) 30px;
+    height: 130px;
+  }
+  :root[data-theme=gremio] .mission-board__head span:nth-child(n) {
+    background-size: auto 180px;
+  }
+  :root[data-theme=gremio] .mission-board__head span:nth-child(2) {
+    background-size: contain;
+    background-position: center top;
+  }
+  :root[data-theme=gremio] .mission-board--plain .mission-board__head {
+    height: 70px;
+  }
+  :root[data-theme=gremio] .mission-board--plain .mission-board__head span:nth-child(2) {
+    background-size: auto 180px;
+    background-position: left top;
+  }
+  :root[data-theme=gremio] .mission-board__body {
+    padding: 4px 14px 20px;
+    background-size:
+      14px auto,
+      14px auto,
+      14px auto,
+      14px auto,
+      auto;
+  }
+  :root[data-theme=gremio] .mission-board__foot {
+    grid-template-columns: 30px 1fr 30px;
+    height: 40px;
+  }
+  :root[data-theme=gremio] .mission-board__foot span:nth-child(n) {
+    background-size: auto 100%;
+  }
+  :root[data-theme=gremio] .mission-grid {
+    grid-template-columns: minmax(0, 300px);
+  }
+  :root[data-theme=gremio] .mission-card {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  :root[data-theme=gremio] :is(button, .button-link) {
+    transition: background-color 0.12s ease, border-color 0.12s ease;
+  }
+}
+:root[data-theme=gremio] .alina-reception {
+  display: none;
+}
+@media (min-width: 1100px) {
+  :root[data-theme=gremio] .layout:has(.alina--visual) .content {
+    padding-bottom: 220px;
+  }
+  :root[data-theme=gremio] .alina--visual {
+    right: 10px;
+    bottom: 0;
+  }
+  :root[data-theme=gremio] .alina--visual .alina-button {
+    position: relative;
+    display: block;
+    width: 250px;
+    padding: 0;
+    border: 0;
+    border-radius: 6px;
+    background: none;
+    box-shadow: none;
+    filter: drop-shadow(0 10px 14px var(--shadow-deep));
+  }
+  :root[data-theme=gremio] .alina--visual .alina-reception {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  :root[data-theme=gremio] .alina--visual .alina-button svg {
+    display: none;
+  }
+  :root[data-theme=gremio] .alina--visual .alina-name {
+    position: absolute;
+    left: 50%;
+    bottom: 12px;
+    transform: translateX(-50%);
+    padding: 3px 12px;
+    white-space: nowrap;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    background: var(--surface) var(--tex-plank) center / cover;
+    color: var(--text);
+    font-family: var(--font-display);
+    font-size: 0.8rem;
+    font-weight: 700;
+  }
+  :root[data-theme=gremio] .alina--visual .alina-button:hover {
+    background: none;
+    color: var(--text);
+  }
+  :root[data-theme=gremio] .alina--visual .alina-button:hover .alina-name {
+    background: var(--accent);
+    color: var(--accent-text);
+  }
+  :root[data-theme=gremio] .alina--visual .alina-button:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
+  }
+}
+:root[data-theme=gremio] .dossier-archive-note {
+  margin: -8px 0 14px;
+  color: var(--muted);
+  font-family: var(--font-paper);
+  font-style: italic;
+}
+:root[data-theme=gremio] .dossier-tabs {
+  gap: 4px;
+  padding: 8px 8px 0;
+  border: 1px solid var(--border);
+  border-bottom: 3px solid var(--border);
+  border-radius: 6px 6px 0 0;
+  background: var(--surface) var(--tex-plank) center / cover;
+}
+:root[data-theme=gremio] .dossier-tabs button {
+  border: 1px solid var(--border);
+  border-bottom: 0;
+  border-radius: 6px 6px 0 0;
+  padding: 7px 12px;
+  color: var(--on-wood);
+}
+:root[data-theme=gremio] .dossier-tabs button.active {
+  background: var(--field-bg);
+  color: var(--seal-text-dark);
+  border-bottom-color: transparent;
+}
+:root[data-theme=gremio] .dossier--archive .form-documents {
+  max-width: none;
+}
+:root[data-theme=gremio] .dossier-doc > h2:first-child::before {
+  content: "\a7  ";
+  opacity: 0.8;
+}
+:root[data-theme=gremio] .dossier-doc .dossier-item {
+  border-bottom: 1px dashed var(--border);
+}
+:root[data-theme=gremio] .dossier-doc .dossier-item.editing {
+  border: 1px solid var(--accent);
+  background: var(--field-bg);
+}
+:root[data-theme=gremio] .dossier-doc .dossier-item__text > strong {
+  font-family: var(--font-paper);
+  font-size: 1.02rem;
+}
+:root[data-theme=gremio] .dossier-doc .sync-group {
+  border-top-style: dashed;
+}

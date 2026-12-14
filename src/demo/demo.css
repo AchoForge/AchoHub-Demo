@@ -1,0 +1,173 @@
+/* Demo-only additions. Colours come only from the theme variables of styles.css (Light, Dark and Gremio). */
+.demo-badge {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 2px 8px;
+  border: 1px dashed var(--accent);
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--muted);
+}
+.demo-controls {
+  margin-top: auto;
+  padding: 16px 10px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  font-size: 0.85rem;
+}
+.demo-controls select {
+  width: auto;
+  padding: 4px 6px;
+  font-size: 0.85rem;
+}
+.demo-link {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  text-decoration: underline;
+  font-size: 0.85rem;
+}
+.demo-link:hover {
+  color: var(--text);
+}
+.demo-confirm {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+.demo-confirm button {
+  padding: 3px 8px;
+  font-size: 0.85rem;
+}
+.demo-sim-tag {
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 1px 6px;
+  border-radius: 999px;
+  border: 1px solid var(--accent);
+  color: var(--muted);
+}
+.demo-drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  justify-content: flex-end;
+  background: color-mix(in srgb, var(--bg) 60%, transparent);
+}
+.demo-drawer {
+  width: min(560px, 100%);
+  height: 100%;
+  margin: 0;
+  overflow-y: auto;
+  border-radius: 0;
+  border-width: 0 0 0 1px;
+}
+.demo-intro-backdrop {
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+}
+.demo-intro {
+  width: min(640px, 100%);
+  max-height: 100%;
+  overflow-y: auto;
+  margin: 0;
+}
+.demo-intro .actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+.demo-disclaimer {
+  margin: 0 0 12px;
+  padding: 8px 10px;
+  border-left: 3px solid var(--accent);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.demo-policy {
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+.demo-policy-title {
+  margin: 0 0 6px;
+}
+.badge.demo-ok {
+  color: var(--success);
+}
+.badge.demo-warn {
+  color: var(--warning);
+}
+.demo-messages,
+.demo-log {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.demo-message {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+}
+.demo-message p {
+  margin: 4px 0;
+}
+.demo-message button,
+.demo-message .button-link {
+  flex-shrink: 0;
+}
+.demo-message .sub,
+.demo-log .sub {
+  display: block;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+.demo-log li {
+  padding: 6px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.9rem;
+}
+.demo-log-blocked .badge,
+.demo-log-failed .badge {
+  color: var(--danger);
+}
+.demo-log-ok .badge {
+  color: var(--success);
+}
+.demo-log-proposed .badge {
+  color: var(--info);
+}
+.demo-log-start {
+  font-weight: 600;
+}
+@media (max-width: 720px) {
+  .demo-controls {
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    padding-top: 8px;
+  }
+  .demo-message {
+    flex-direction: column;
+  }
+}
+@media print {
+  .demo-controls,
+  .demo-drawer-backdrop {
+    display: none;
+  }
+}
