@@ -1,0 +1,13 @@
+import {readFileSync} from 'node:fs';
+import {runInNewContext} from 'node:vm';
+import assert from 'node:assert/strict';
+import {test} from 'node:test';
+const html=readFileSync(new URL('./index.html',import.meta.url),'utf8');
+const code=html.match(/<script id="engine">([\s\S]*?)<\/script>/)[1];
+const {initialState,reduce}=runInNewContext(code+'\n;({initialState,reduce})');
+const apply=(s,type,extra={})=>reduce(s,{type,...extra});
+test('routine notice is applied once; duplicate has no second write',()=>{let s=initialState();apply(s,'routine');apply(s,'routine');assert.equal(s.audit.length,1);assert.equal(s.duplicates,1);assert.equal(s.records.northstar.stage,'Assessment');});
+test('offer deduplicates and requires owner decision; approval is not execution',()=>{let s=initialState();apply(s,'offer');apply(s,'offer');assert.equal(s.inbox.detections,2);assert.equal(s.audit.length,0);apply(s,'approve',{revision:1});assert.equal(s.inbox.status,'decided');assert.equal(s.audit.length,0);apply(s,'execute',{revision:2});assert.equal(s.inbox.status,'resolved');assert.equal(s.audit.length,1);apply(s,'execute',{revision:3});assert.equal(s.audit.length,1);});
+test('pause blocks domain write without losing approval; retry works after resume',()=>{let s=initialState();apply(s,'offer');apply(s,'approve',{revision:1});apply(s,'policy',{key:'paused',value:true});apply(s,'execute',{revision:2});assert.equal(s.inbox.execution,'failed');assert.equal(s.inbox.status,'decided');assert.equal(s.audit.length,0);apply(s,'policy',{key:'paused',value:false});apply(s,'execute',{revision:3});assert.equal(s.inbox.status,'resolved');assert.equal(s.audit.length,1);});
+test('levels 0 and 1 block writes; level 3 still needs consent',()=>{let s=initialState();for(const level of [0,1]){apply(s,'policy',{key:'level',value:level});apply(s,'routine');assert.equal(s.audit.length,0);}apply(s,'policy',{key:'level',value:3});apply(s,'policy',{key:'consent',value:false});apply(s,'routine');assert.equal(s.audit.length,0);apply(s,'policy',{key:'consent',value:true});apply(s,'routine');assert.equal(s.audit.length,1);});
+test('stale revision and dismissal do not execute; closed replay never reopens',()=>{let s=initialState();apply(s,'offer');apply(s,'approve',{revision:0});assert.equal(s.inbox.status,'open');apply(s,'dismiss',{revision:1});apply(s,'offer');apply(s,'execute',{revision:2});assert.equal(s.inbox.status,'dismissed');assert.equal(s.audit.length,0);});
